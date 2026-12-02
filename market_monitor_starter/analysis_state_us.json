@@ -5,9 +5,9 @@
   "last_reference_session": "2026-11-25",
   "last_config_revision": "2026-10-19.1",
   "last_price_by_symbol": {
-    "QQQ": 670.01,
-    "QQQM": 275.85,
-    "VOO": 679.33
+    "QQQ": 666.26,
+    "QQQM": 275.43,
+    "VOO": 678.75
   },
   "last_active_conditions": [
     "QQQ:high252:-10",
@@ -18,8 +18,8 @@
     "VOO:below:first",
     "VOO:below:second"
   ],
-  "current_judgment": "QQQM conditional plan/stabilization review remains, no upgrade; VOO watch. Material yield risk warrants caution; do not chase. No sizing or orders.",
-  "next_conditions": "Dec2 10:30 ET / Dec3 00:30 KST: verify collector recovery and ADP release reaction, 10y >5%, QQQ 651.10/636.53, QQQM 262.09/280, VOO 670/680 (Dec1 high 680.44, close 679.33). Invalidation lows 607.74/250.27/639.26 remain historical watch levels. Verify current SMA50/200 ATR14 and Nov27 completed weekly EMA/RSI; no continuous rearm.",
+  "current_judgment": "QQQM conditional plan/stabilization review remains, no upgrade; VOO watch. Yield above 5% and semiconductor weakness warrant caution; no sizing or orders.",
+  "next_conditions": "Dec2 11:30 ET / Dec3 01:30 KST: verify QQQ 651.10, QQQM 262.09/280, VOO 670/680; 10y 5% and chip weakness broadening; verify collector recovery, daily SMA50/200 ATR14 and Nov27 completed weekly EMA/RSI. Historical invalidation lows 607.74/250.27/639.26. No continuous rearm.",
   "last_report_prepared_utc": "2026-12-01T20:33:31Z",
   "last_report_kind": "2026-12-01_INTRADAY_EXTERNAL_COLLECTOR_SKIPS_VERIFIED",
   "last_report_condition_ids": [
@@ -4365,21 +4365,109 @@
       ],
       "checked_at_utc": "2026-12-01T22:32:22Z",
       "refresh_condition": "At publication or calendar change"
+    },
+    "US_DEC02_ADP_RELEASE": {
+      "observed_date": "2026-12-02",
+      "nov_jobs": 76000,
+      "consensus": 80000,
+      "oct_revised": 67000,
+      "oct_initial": 86000,
+      "source_urls": [
+        "https://mediacenter.adp.com/",
+        "https://www.reuters.com/business/us-private-payrolls-increase-moderately-november-adp-says-2026-12-02/"
+      ],
+      "checked_at_utc": "2026-12-02T15:25:52Z",
+      "refresh_condition": "New release or revision"
+    },
+    "US_DEC02_1030_RISK": {
+      "checked_at_utc": "2026-12-02T15:25:52Z",
+      "nominal_10y": {
+        "value": 5.069,
+        "provider_previous": 5.056,
+        "at_et": "2026-12-02T10:22:32-05:00",
+        "source_url": "https://www.investing.com/rates-bonds/u.s.-10-year-bond-yield"
+      },
+      "vix": {
+        "value": 18.93,
+        "at_et": "2026-12-02T09:57:01-05:00",
+        "source_url": "https://www.investing.com/indices/volatility-s-p-500"
+      },
+      "sox": {
+        "pct": -2.1,
+        "at_et": "2026-12-02T10:02:32-05:00",
+        "source_url": "https://www.investing.com/indices/phlx-semiconductor"
+      },
+      "rsp": {
+        "pct": 0.72,
+        "at_et": "2026-12-02T10:12:00-05:00",
+        "source_url": "https://stockanalysis.com/etf/rsp/",
+        "proxy": true
+      },
+      "relative_volume": "unverified",
+      "refresh_condition": "Next eligible observation"
+    },
+    "US_DEC02_VXN_DAILY": {
+      "value": 27.26,
+      "prior": 30.46,
+      "session": "2026-12-01",
+      "source_url": "https://fred.stlouisfed.org/series/VXNCLS",
+      "checked_at_utc": "2026-12-02T15:25:52Z",
+      "refresh_condition": "Next daily publication"
+    },
+    "CNN_DEC02_1030_SECONDARY": {
+      "score": 34,
+      "band": "fear",
+      "date": "2026-12-02",
+      "source_day_ago": 34,
+      "source_week_ago": 21,
+      "component_timestamp_et": "2026-12-02T09:12:00-05:00",
+      "score_timestamp": "unverified",
+      "primary": "unverified",
+      "comparable_five_sessions": "unverified",
+      "source_url": "https://fgscore.com/en/markets/sp500",
+      "checked_at_utc": "2026-12-02T15:25:52Z",
+      "refresh_condition": "New score with verified timestamp or comparable history"
+    },
+    "US_DEC02_FORWARD_EVENTS": {
+      "checked_at_utc": "2026-12-02T15:25:52Z",
+      "events": [
+        {
+          "date": "2026-12-02",
+          "event": "Salesforce and Snowflake after close",
+          "source_urls": [
+            "https://investor.salesforce.com/news/news-details/2026/Salesforce-Announces-Date-of-Third-Quarter-Fiscal-2027-Earnings-Release-and-Webcast/default.aspx",
+            "https://www.snowflake.com/en/news/press-releases/fy27-q3-earnings-date-announcement/"
+          ]
+        },
+        {
+          "date": "2026-12-03",
+          "time_et": "10:00",
+          "event": "ISM services PMI",
+          "source_url": "https://www.financecalendar.com/event/us-ism-services-pmi-december-2026/"
+        },
+        {
+          "date": "2026-12-04",
+          "time_et": "08:30",
+          "event": "BLS Employment Situation",
+          "source_url": "https://www.bls.gov/schedule/2026/12_sched.htm"
+        }
+      ],
+      "refresh_condition": "Release or calendar change"
     }
   },
   "privacy": "Only public market facts, source timestamps and generic monitoring judgments; never portfolio holdings, balances, credentials, or personal information",
-  "last_evaluation_utc": "2026-12-01T22:32:22Z",
-  "last_check_prepared_utc": "2026-12-01T22:32:22Z",
-  "last_check_kind": "2026-12-01_EOD_EXTERNAL",
+  "last_evaluation_utc": "2026-12-02T15:25:52Z",
+  "last_check_prepared_utc": "2026-12-02T15:25:52Z",
+  "last_check_kind": "2026-12-02_INTRADAY_EXTERNAL",
   "last_check_condition_ids": [
-    "QQQ:external_close_above_15pct_drawdown_line_plus_old_atr_buffer",
+    "QQQ:external_sample_above_15pct_drawdown_line_plus_old_atr_buffer",
     "QQQM:external_below:third",
     "VOO:external_band:second",
     "US:collector_stale",
     "US:external_10y_yield_above_5pct_observation"
   ],
   "last_notification_decision": "skip_no_material_change",
-  "last_price_source": "Investing.com provider daily Close, StockAnalysis regular close cross-check",
+  "last_price_source": "StockAnalysis timestamped external quotes",
   "last_external_end_of_day": {
     "session": "2026-12-01",
     "mode": "external_provider_daily_close",
@@ -4445,48 +4533,48 @@
     "limitations": "Provider daily close subject to revision; high252 references from Nov25 collector approximate; no preopen reference, corporate-action guard or updated daily/weekly technicals. No 5-min proxy."
   },
   "last_data_quality_observation": {
-    "checked_at_utc": "2026-12-01T22:32:22Z",
+    "checked_at_utc": "2026-12-02T15:25:52Z",
     "github_snapshot_date": "2026-11-25",
     "generated_utc": "2026-11-25T22:40:52.200847+00:00",
     "snapshot_sha": "2c47f64a17eb4790f0c1d3406880e603cfba8e85",
     "mode": "end_of_day",
     "reference_fixed_before_open": false,
-    "comparison_kind": "external daily close versus Nov30 provider close; collector unchanged",
+    "comparison_kind": "external quotes vs Dec1 provider close; collector unchanged",
     "corporate_action_guard_today": "unverified",
-    "latest_run_status_this_check": "Not rechecked; last 15:30 check verified skips; no fresh collector snapshot."
+    "latest_run_status_this_check": "Not rechecked; previously verified skipped jobs; no fresh collector snapshot"
   },
   "last_check_report_decision": "skip_no_material_change",
-  "last_assessment_nominal_et": "2026-12-01T17:30:00-05:00",
-  "last_assessment_prepared_utc": "2026-12-01T22:32:22Z",
-  "last_assessment_kind": "2026-12-01_EOD_EXTERNAL",
+  "last_assessment_nominal_et": "2026-12-02T10:30:00-05:00",
+  "last_assessment_prepared_utc": "2026-12-02T15:25:52Z",
+  "last_assessment_kind": "2026-12-02_INTRADAY_EXTERNAL",
   "last_assessment_condition_ids": [
-    "QQQ:external_close_above_15pct_drawdown_line_plus_old_atr_buffer",
+    "QQQ:external_sample_above_15pct_drawdown_line_plus_old_atr_buffer",
     "QQQM:external_below:third",
     "VOO:external_band:second",
     "US:collector_stale",
     "US:external_10y_yield_above_5pct_observation"
   ],
-  "last_check_report_decision_reason": "Dec1 16:00 ET provider daily closes cross-checked: QQQ 670.01 +1.80%, QQQM 275.85 +1.85%, VOO 679.33 +0.96%; VOO intraday high 680.44 but close below 680. QQQM below third band by 4.15 USD; no new downside crossing. SOX +4.71%, RSP +0.41% proxy, VIX 19.25, 10y provider day-end 5.069% (+14.2bp), FRED Nov30 nominal 4.93 real 2.78 VXN 30.46. FGScore 35 unchanged, component time 16:11 ET not index publication, primary and comparable five sessions unverified. Marvell release revenue 3.155bn +52% YoY, Q4 guidance 3.9bn +/-5%; no upgrade. Collector unchanged Nov25; previously reported skipped jobs not newly checked. Current daily/weekly technicals, preopen reference and corporate action protection unverified. Existing judgment unchanged. No notification for repeated conditions; no orders.",
-  "last_check_attempt_utc": "2026-12-01T22:32:22Z",
-  "last_check_nominal_et": "2026-12-01T17:30:00-05:00",
-  "last_check_data_status": "external_daily_close_verified_collector_stale_technical_unverified",
-  "last_evaluation_prepared_utc": "2026-12-01T22:32:22Z",
-  "last_evaluation_kind": "2026-12-01_EOD_EXTERNAL",
+  "last_check_report_decision_reason": "Dec2 external quotes QQQ 666.26 -0.56% 10:14, QQQM 275.43 -0.15% 09:57, VOO 678.75 -0.09% 10:19 EST; prior Dec1 provider closes. No fresh downside threshold or band crossing. SOX -2.10% 10:02, RSP +0.72% 10:12 proxy, VIX 18.93 09:57, 10y 5.069% 10:22 (provider prior 5.056, differs from previous stored 5.069; compare within source only). FRED real yield 2.78 Nov30; VXN Dec1 27.26 vs Nov30 30.46 daily. ADP November +76000 vs 80000 expected, Oct revised 67000; semiconductor weakness but broad participation and volatility do not confirm generalized selloff. FGScore 34 fear, same as its day-ago reading, component 09:12 not score publication, CNN inaccessible, five trading days unverified. Collector unchanged Nov25 EOD; current daily/weekly technicals, preopen reference, corporate action guard and relative volume unavailable. Existing QQQM conditional review and VOO watch unchanged. No orders.",
+  "last_check_attempt_utc": "2026-12-02T15:25:52Z",
+  "last_check_nominal_et": "2026-12-02T10:30:00-05:00",
+  "last_check_data_status": "external_timestamped_quotes_collector_stale_technical_unverified",
+  "last_evaluation_prepared_utc": "2026-12-02T15:25:52Z",
+  "last_evaluation_kind": "2026-12-02_INTRADAY_EXTERNAL",
   "last_evaluation_condition_ids": [
-    "QQQ:external_close_above_15pct_drawdown_line_plus_old_atr_buffer",
+    "QQQ:external_sample_above_15pct_drawdown_line_plus_old_atr_buffer",
     "QQQM:external_below:third",
     "VOO:external_band:second",
     "US:collector_stale",
     "US:external_10y_yield_above_5pct_observation"
   ],
-  "last_check_completed_utc": "2026-12-01T22:32:22Z",
+  "last_check_completed_utc": "2026-12-02T15:25:52Z",
   "last_assessment_snapshot_generated_utc": "2026-11-25T22:40:52.200847+00:00",
   "last_stale_snapshot_observed": {
     "latest_generated_utc": "2026-11-25T22:40:52.200847+00:00",
     "latest_mode": "end_of_day",
-    "requested_session": "2026-12-01",
+    "requested_session": "2026-12-02",
     "snapshot_sha": "2c47f64a17eb4790f0c1d3406880e603cfba8e85",
-    "note": "Still stale; current daily close independently checked."
+    "note": "Still stale; external quotes used."
   },
   "last_end_of_day_data_quality": {
     "checked_at_utc": "2026-12-01T22:32:22Z",
@@ -4520,15 +4608,57 @@
     "US:external_10y_yield_above_5pct_observation",
     "US:collector_snapshot_persistence_skipped_verified"
   ],
-  "last_check_summary": "Dec1 16:00 ET provider daily closes cross-checked: QQQ 670.01 +1.80%, QQQM 275.85 +1.85%, VOO 679.33 +0.96%; VOO intraday high 680.44 but close below 680. QQQM below third band by 4.15 USD; no new downside crossing. SOX +4.71%, RSP +0.41% proxy, VIX 19.25, 10y provider day-end 5.069% (+14.2bp), FRED Nov30 nominal 4.93 real 2.78 VXN 30.46. FGScore 35 unchanged, component time 16:11 ET not index publication, primary and comparable five sessions unverified. Marvell release revenue 3.155bn +52% YoY, Q4 guidance 3.9bn +/-5%; no upgrade. Collector unchanged Nov25; previously reported skipped jobs not newly checked. Current daily/weekly technicals, preopen reference and corporate action protection unverified. Existing judgment unchanged. No notification for repeated conditions; no orders.",
-  "last_checked_at_utc": "2026-12-01T22:32:22Z",
-  "last_check_slot_et": "2026-12-01T17:30:00-05:00",
+  "last_check_summary": "Dec2 external quotes QQQ 666.26 -0.56% 10:14, QQQM 275.43 -0.15% 09:57, VOO 678.75 -0.09% 10:19 EST; prior Dec1 provider closes. No fresh downside threshold or band crossing. SOX -2.10% 10:02, RSP +0.72% 10:12 proxy, VIX 18.93 09:57, 10y 5.069% 10:22 (provider prior 5.056, differs from previous stored 5.069; compare within source only). FRED real yield 2.78 Nov30; VXN Dec1 27.26 vs Nov30 30.46 daily. ADP November +76000 vs 80000 expected, Oct revised 67000; semiconductor weakness but broad participation and volatility do not confirm generalized selloff. FGScore 34 fear, same as its day-ago reading, component 09:12 not score publication, CNN inaccessible, five trading days unverified. Collector unchanged Nov25 EOD; current daily/weekly technicals, preopen reference, corporate action guard and relative volume unavailable. Existing QQQM conditional review and VOO watch unchanged. No orders.",
+  "last_checked_at_utc": "2026-12-02T15:25:52Z",
+  "last_check_slot_et": "2026-12-02T10:30:00-05:00",
   "notification_decision": "skip_no_material_change",
   "last_daily_reference_session_date": "2026-11-24",
-  "last_inspection_utc": "2026-12-01T22:32:22Z",
-  "last_inspection_kind": "2026-12-01_EOD_EXTERNAL",
-  "last_inspection_data_status": "external_daily_close_verified_collector_stale_technical_unverified",
+  "last_inspection_utc": "2026-12-02T15:25:52Z",
+  "last_inspection_kind": "2026-12-02_INTRADAY_EXTERNAL",
+  "last_inspection_data_status": "external_timestamped_quotes_collector_stale_technical_unverified",
   "last_external_intraday": {
+    "observed_market_date": "2026-12-02",
+    "quote_provider": "StockAnalysis",
+    "quote_type": "timestamped intraday last prices not 5min bars",
+    "quotes": {
+      "QQQ": {
+        "price": 666.26,
+        "previous_close": 670.01,
+        "high252_reference": 759.6599731445312,
+        "at_et": "2026-12-02T10:14:00-05:00",
+        "age_minutes_at_nominal_slot": 16,
+        "pct": -0.5596931389083792,
+        "approx_drawdown_pct": -12.294970966801378,
+        "source_url": "https://stockanalysis.com/etf/qqq/"
+      },
+      "QQQM": {
+        "price": 275.43,
+        "previous_close": 275.85,
+        "high252_reference": 312.760009765625,
+        "at_et": "2026-12-02T09:57:00-05:00",
+        "age_minutes_at_nominal_slot": 33,
+        "pct": -0.15225666122893333,
+        "approx_drawdown_pct": -11.935672272679366,
+        "source_url": "https://stockanalysis.com/etf/qqqm/"
+      },
+      "VOO": {
+        "price": 678.75,
+        "previous_close": 679.33,
+        "high252_reference": 716.2000122070312,
+        "at_et": "2026-12-02T10:19:00-05:00",
+        "age_minutes_at_nominal_slot": 11,
+        "pct": -0.08537824032502916,
+        "approx_drawdown_pct": -5.228987931964124,
+        "source_url": "https://stockanalysis.com/etf/voo/"
+      }
+    },
+    "quotes_not_same_instant": true,
+    "validated_as_same_day": true,
+    "confirmed_github_data": false,
+    "external_reference_session": "2026-12-01",
+    "note": "Stale Nov25 high252 approximate; no current fixed reference or corporate action guard."
+  },
+  "last_external_intraday_previous": {
     "observed_market_date": "2026-12-01",
     "quote_provider": "StockAnalysis",
     "quote_type": "timestamped intraday last prices not 5min bars",
@@ -4570,54 +4700,12 @@
     "external_reference_session": "2026-11-30",
     "note": "Stale high252 approximate; no current fixed reference or corporate action guard."
   },
-  "last_external_intraday_previous": {
-    "observed_market_date": "2026-12-01",
-    "quote_provider": "StockAnalysis",
-    "quote_type": "timestamped intraday last prices not 5min bars",
-    "quotes": {
-      "QQQ": {
-        "price": 668.14,
-        "previous_close": 658.15,
-        "high252_reference": 759.659973,
-        "at_et": "2026-12-01T14:00:00-05:00",
-        "age_minutes_at_nominal_slot": 30,
-        "pct": 1.5178910582693828,
-        "approx_drawdown_pct": -12.047491805916177,
-        "source_url": "https://stockanalysis.com/etf/qqq/"
-      },
-      "QQQM": {
-        "price": 275.41,
-        "previous_close": 270.85,
-        "high252_reference": 312.76001,
-        "at_et": "2026-12-01T14:08:00-05:00",
-        "age_minutes_at_nominal_slot": 22,
-        "pct": 1.683588702233707,
-        "approx_drawdown_pct": -11.942067018094804,
-        "source_url": "https://stockanalysis.com/etf/qqqm/"
-      },
-      "VOO": {
-        "price": 679.38,
-        "previous_close": 672.84,
-        "high252_reference": 716.200012,
-        "at_et": "2026-12-01T14:14:00-05:00",
-        "age_minutes_at_nominal_slot": 16,
-        "pct": 0.971999286606029,
-        "approx_drawdown_pct": -5.141023650248144,
-        "source_url": "https://stockanalysis.com/etf/voo/"
-      }
-    },
-    "quotes_not_same_instant": true,
-    "validated_as_same_day": true,
-    "confirmed_github_data": false,
-    "external_reference_session": "2026-11-30",
-    "note": "Saved provider prior close; stale Nov25 collector high252 approximate. No current fixed reference or corporate action guard."
-  },
-  "next_check_condition": "Dec2 10:30 ET / Dec3 00:30 KST: verify collector recovery and ADP release reaction, 10y >5%, QQQ 651.10/636.53, QQQM 262.09/280, VOO 670/680 (Dec1 high 680.44, close 679.33). Invalidation lows 607.74/250.27/639.26 remain historical watch levels. Verify current SMA50/200 ATR14 and Nov27 completed weekly EMA/RSI; no continuous rearm.",
+  "next_check_condition": "Dec2 11:30 ET / Dec3 01:30 KST: verify QQQ 651.10, QQQM 262.09/280, VOO 670/680; 10y 5% and chip weakness broadening; verify collector recovery, daily SMA50/200 ATR14 and Nov27 completed weekly EMA/RSI. Historical invalidation lows 607.74/250.27/639.26. No continuous rearm.",
   "delivery_status": "unverified",
   "last_assessment_report_decision": "skip_no_material_change",
-  "last_external_review_session": "2026-12-01",
+  "last_external_review_session": "2026-12-02",
   "last_external_active_conditions": [
-    "QQQ:external_close_above_15pct_drawdown_line_plus_old_atr_buffer",
+    "QQQ:external_sample_above_15pct_drawdown_line_plus_old_atr_buffer",
     "QQQM:external_below:third",
     "VOO:external_band:second",
     "US:collector_stale",
