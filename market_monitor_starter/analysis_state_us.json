@@ -5,9 +5,9 @@
   "last_reference_session": "2026-12-04",
   "last_config_revision": "2026-10-19.1",
   "last_price_by_symbol": {
-    "QQQ": 637.22,
-    "QQQM": 262.07,
-    "VOO": 644.41
+    "QQQ": 638.85,
+    "QQQM": 262.59,
+    "VOO": 645.65
   },
   "last_active_conditions": [
     "QQQM:below:first",
@@ -15,10 +15,10 @@
     "QQQM:below:third",
     "VOO:below:first",
     "VOO:below:second",
-    "VOO:below:third"
+    "VOO:band:third"
   ],
-  "current_judgment": "VOO external quote 644.41 and day low 642.70 breach confirmed configured third band lower edge 645 and Dec11 low 645.12 intraday, not daily close. Approx -10.02% vs stale Dec4 252 close high, not confirmed fresh drawdown signal. QQQ 637.22 and QQQM 262.07 remain below recovery levels but observed lows 634.33/261.23 above Dec10-11 lows. VIX rises, SOX negative (older sample), RSP negative, nominal yield eases. FGScore secondary 25 vs 27, official CNN unverified; no <25 at latest secondary observation. Plan conditional review only with verified prices and budget/risk, stabilization defer; prior VOO low breach invalidates prior stabilization premise. No new confirmed daily drop. Collector unchanged Dec4.",
-  "next_conditions": "Dec14 14:30 ET: VOO 642.70 hold or lower; reclaim 645 then 645.12/652.76/655; QQQ 634.33/631.66, reclaim 640.62/645.28; QQQM 261.23/260.11/259.90, reclaim 264.05/265.76. Dec14 daily close and Dec18 weekly close. Existing calendar: Oracle after close, Dec15 PPI, Dec16 retail sales/industrial production, Micron Dec17. Revalidate collector.",
+  "current_judgment": "No material new confirmed price event. VOO sampled 645.65 back inside third band after intraday low 642.70, no continuous rearm or daily recovery; QQQ and QQQM lows unchanged, still below recovery levels. FGScore secondary 24 vs 25, component timestamp 13:21 ET, official score/time and prior five trading sessions unverified; threshold is secondary only, no new buy decision. VIX eases 24.23 to 23.73; SOX and RSP negative, no broad reversal. Plan conditional review only, stabilization defer; budget/risk not established. No fresh collector drawdown or daily signal.",
+  "next_conditions": "Dec14 15:30 ET: VOO hold 645/645.12 or retest 642.70; QQQ 634.33/631.66, reclaim 640.62/645.28; QQQM 261.23/260.11/259.90, reclaim 264.05/265.76. Daily close 17:30 ET; weekly Dec18. Recheck official sentiment, collector, existing Oracle/PPI calendar.",
   "last_report_prepared_utc": "2026-12-14T18:30:39Z",
   "last_report_kind": "2026-12-14_INTRADAY_EXTERNAL_VOO_BAND_BREAK_DATA_LIMIT",
   "last_report_condition_ids": [
@@ -31,12 +31,12 @@
   "notification_delivery_status": "unverified",
   "low_frequency_cache": {
     "CNN_FEAR_GREED": {
-      "value": 25,
-      "stage": "Fear",
+      "value": 24,
+      "stage": "Extreme Fear (secondary)",
       "source": "https://fgscore.com/en/markets/sp500",
-      "observed_at": "2026-12-14T12:21:00-05:00",
-      "checked_at_utc": "2026-12-14T18:30:39Z",
-      "previous_sample": 27,
+      "observed_at": "2026-12-14T13:21:00-05:00",
+      "checked_at_utc": "2026-12-14T19:27:39Z",
+      "previous_sample": 25,
       "one_week_ago": 31,
       "official_cnn_verified": false,
       "prior_session_and_five_session_comparison": "unverified",
@@ -7936,19 +7936,45 @@
         "source": "https://fred.stlouisfed.org/series/VXNCLS"
       },
       "refresh_condition": "next eligible check for intraday, daily series on new publication"
+    },
+    "MARKET_RISK_DEC14_1430": {
+      "checked_at_utc": "2026-12-14T19:27:39Z",
+      "observed": {
+        "VIX": {
+          "value": 23.73,
+          "at_et": "14:19:16",
+          "source": "https://www.investing.com/indices/volatility-s-p-500"
+        },
+        "SOX": {
+          "pct": -0.63,
+          "at_et": "14:05:27",
+          "source": "https://www.investing.com/indices/phlx-semiconductor"
+        },
+        "RSP": {
+          "pct": -0.14,
+          "at_et": "13:57",
+          "source": "https://stockanalysis.com/etf/rsp/"
+        },
+        "DGS10_intraday": {
+          "value": 4.85,
+          "at_et": "14:17:49",
+          "source": "https://www.investing.com/rates-bonds/u.s.-10-year-bond-yield"
+        }
+      },
+      "refresh_condition": "next supported regular check"
     }
   },
   "privacy": "Only public market facts, source timestamps and generic monitoring judgments; never portfolio holdings, balances, credentials, or personal information",
-  "last_evaluation_utc": "2026-12-14T18:30:39Z",
-  "last_check_prepared_utc": "2026-12-14T18:30:39Z",
-  "last_check_kind": "2026-12-14_INTRADAY_EXTERNAL_VOO_BAND_BREAK_DATA_LIMIT",
+  "last_evaluation_utc": "2026-12-14T19:27:39Z",
+  "last_check_prepared_utc": "2026-12-14T19:27:39Z",
+  "last_check_kind": "2026-12-14_INTRADAY_EXTERNAL_NO_MATERIAL_CHANGE_DATA_LIMIT",
   "last_check_condition_ids": [
-    "VOO:below:third",
-    "VOO:sample_break:645.12",
-    "VOO:stale_high252_context:-10"
+    "VOO:sample_reclaim:645",
+    "VOO:sample_reclaim:645.12",
+    "CNN:secondary:below25"
   ],
-  "last_notification_decision": "report_material_voo_band_break",
-  "last_price_source": "StockAnalysis Dec14 regular quotes, Dec11 daily rows, Dec4 peak context",
+  "last_notification_decision": "skip_no_material_new_confirmed_signal",
+  "last_price_source": "StockAnalysis Dec14 regular quotes; Dec11 provider close; Dec4 peak context",
   "last_external_end_of_day": {
     "session": "2026-12-11",
     "mode": "external_provider_daily_rows_and_close_quotes",
@@ -8047,12 +8073,12 @@
     "limitations": "Dividend histories and raw/adjusted equality checked; full guard unverified"
   },
   "last_data_quality_observation": {
-    "checked_at_utc": "2026-12-14T18:30:39Z",
-    "nominal_slot_et": "2026-12-14T13:30:00-05:00",
+    "checked_at_utc": "2026-12-14T19:27:39Z",
+    "nominal_slot_et": "2026-12-14T14:30:00-05:00",
     "generated_utc": "2026-12-04T21:34:57.394327+00:00",
     "mode": "end_of_day",
     "market_session": "2026-12-04",
-    "age_minutes": 14215.693433333334,
+    "age_minutes": 14272.693433333334,
     "collector_snapshot_sha": "5a414ef4739aa48b85c730871d4dbb3aeadcd6c4",
     "github_valid_for_current_session": false,
     "reference_file_session": "2026-12-04",
@@ -8060,8 +8086,8 @@
     "today_reference_verified": false,
     "external_previous_close_session": "2026-12-11",
     "external_previous_close_matches_saved_provider_eod": true,
-    "corporate_action_guard": "Dec11 raw and adjusted closes agree; full guard and today preopen reference unverified",
-    "workflow_jobs": "Rechecked previously identified run 48968490889: collect success, save/configure/upload/deploy skipped. Latest run listing not verified in this run; schedule issue previously documented, root cause unverified.",
+    "corporate_action_guard": "unverified current session",
+    "workflow_jobs": "known run 48968490889 collect success, save/upload/deploy skipped; latest list not retrieved",
     "workflow_url": "https://github.com/ljh091717-cloud/market-etf-monitor/actions/runs/48968490889",
     "source_url": "https://github.com/ljh091717-cloud/market-etf-monitor/blob/main/market_monitor_starter/docs/data/latest.json",
     "daily_indicators_verified": false,
@@ -8069,43 +8095,43 @@
     "current_week_provisional_verified": false,
     "provider_exchange_certified": false,
     "quote_age_minutes_by_symbol": {
-      "QQQ": 3.65,
-      "QQQM": 12.65,
-      "VOO": 22.65
+      "QQQ": 26.65,
+      "QQQM": 9.65,
+      "VOO": 18.65
     },
-    "relative_volume": "not verified",
-    "direct_market_breadth": "not verified",
-    "run_context_timestamp": "2026-12-14T18:30:39Z"
+    "relative_volume": "unverified",
+    "direct_market_breadth": "unverified current slot; RSP proxy",
+    "run_context_timestamp": "2026-12-14T19:27:39Z"
   },
-  "last_check_report_decision": "report_material_voo_band_break",
-  "last_assessment_nominal_et": "2026-12-14T13:30:00-05:00",
-  "last_assessment_prepared_utc": "2026-12-14T18:30:39Z",
-  "last_assessment_kind": "2026-12-14_INTRADAY_EXTERNAL_VOO_BAND_BREAK_DATA_LIMIT",
+  "last_check_report_decision": "skip_no_material_new_confirmed_signal",
+  "last_assessment_nominal_et": "2026-12-14T14:30:00-05:00",
+  "last_assessment_prepared_utc": "2026-12-14T19:27:39Z",
+  "last_assessment_kind": "2026-12-14_INTRADAY_EXTERNAL_NO_MATERIAL_CHANGE_DATA_LIMIT",
   "last_assessment_condition_ids": [
-    "VOO:below:third",
-    "VOO:sample_break:645.12",
-    "VOO:stale_high252_context:-10"
+    "VOO:sample_reclaim:645",
+    "VOO:sample_reclaim:645.12",
+    "CNN:secondary:below25"
   ],
-  "last_check_report_decision_reason": "VOO external quote 644.41 and day low 642.70 breach confirmed configured third band lower edge 645 and Dec11 low 645.12 intraday, not daily close. Approx -10.02% vs stale Dec4 252 close high, not confirmed fresh drawdown signal. QQQ 637.22 and QQQM 262.07 remain below recovery levels but observed lows 634.33/261.23 above Dec10-11 lows. VIX rises, SOX negative (older sample), RSP negative, nominal yield eases. FGScore secondary 25 vs 27, official CNN unverified; no <25 at latest secondary observation. Plan conditional review only with verified prices and budget/risk, stabilization defer; prior VOO low breach invalidates prior stabilization premise. No new confirmed daily drop. Collector unchanged Dec4.",
-  "last_check_attempt_utc": "2026-12-14T18:30:39Z",
-  "last_check_nominal_et": "2026-12-14T13:30:00-05:00",
+  "last_check_report_decision_reason": "No material new confirmed price event. VOO sampled 645.65 back inside third band after intraday low 642.70, no continuous rearm or daily recovery; QQQ and QQQM lows unchanged, still below recovery levels. FGScore secondary 24 vs 25, component timestamp 13:21 ET, official score/time and prior five trading sessions unverified; threshold is secondary only, no new buy decision. VIX eases 24.23 to 23.73; SOX and RSP negative, no broad reversal. Plan conditional review only, stabilization defer; budget/risk not established. No fresh collector drawdown or daily signal.",
+  "last_check_attempt_utc": "2026-12-14T19:27:39Z",
+  "last_check_nominal_et": "2026-12-14T14:30:00-05:00",
   "last_check_data_status": "external_intraday_only",
-  "last_evaluation_prepared_utc": "2026-12-14T18:30:39Z",
-  "last_evaluation_kind": "2026-12-14_INTRADAY_EXTERNAL_VOO_BAND_BREAK_DATA_LIMIT",
+  "last_evaluation_prepared_utc": "2026-12-14T19:27:39Z",
+  "last_evaluation_kind": "2026-12-14_INTRADAY_EXTERNAL_NO_MATERIAL_CHANGE_DATA_LIMIT",
   "last_evaluation_condition_ids": [
-    "VOO:below:third",
-    "VOO:sample_break:645.12",
-    "VOO:stale_high252_context:-10"
+    "VOO:sample_reclaim:645",
+    "VOO:sample_reclaim:645.12",
+    "CNN:secondary:below25"
   ],
-  "last_check_completed_utc": "2026-12-14T18:30:39Z",
+  "last_check_completed_utc": "2026-12-14T19:27:39Z",
   "last_assessment_snapshot_generated_utc": null,
   "last_stale_snapshot_observed": {
-    "checked_at_utc": "2026-12-14T18:30:39Z",
-    "nominal_slot_et": "2026-12-14T13:30:00-05:00",
+    "checked_at_utc": "2026-12-14T19:27:39Z",
+    "nominal_slot_et": "2026-12-14T14:30:00-05:00",
     "generated_utc": "2026-12-04T21:34:57.394327+00:00",
     "mode": "end_of_day",
     "market_session": "2026-12-04",
-    "age_minutes": 14215.693433333334,
+    "age_minutes": 14272.693433333334,
     "collector_snapshot_sha": "5a414ef4739aa48b85c730871d4dbb3aeadcd6c4",
     "github_valid_for_current_session": false,
     "reference_file_session": "2026-12-04",
@@ -8113,8 +8139,8 @@
     "today_reference_verified": false,
     "external_previous_close_session": "2026-12-11",
     "external_previous_close_matches_saved_provider_eod": true,
-    "corporate_action_guard": "Dec11 raw and adjusted closes agree; full guard and today preopen reference unverified",
-    "workflow_jobs": "Rechecked previously identified run 48968490889: collect success, save/configure/upload/deploy skipped. Latest run listing not verified in this run; schedule issue previously documented, root cause unverified.",
+    "corporate_action_guard": "unverified current session",
+    "workflow_jobs": "known run 48968490889 collect success, save/upload/deploy skipped; latest list not retrieved",
     "workflow_url": "https://github.com/ljh091717-cloud/market-etf-monitor/actions/runs/48968490889",
     "source_url": "https://github.com/ljh091717-cloud/market-etf-monitor/blob/main/market_monitor_starter/docs/data/latest.json",
     "daily_indicators_verified": false,
@@ -8122,13 +8148,13 @@
     "current_week_provisional_verified": false,
     "provider_exchange_certified": false,
     "quote_age_minutes_by_symbol": {
-      "QQQ": 3.65,
-      "QQQM": 12.65,
-      "VOO": 22.65
+      "QQQ": 26.65,
+      "QQQM": 9.65,
+      "VOO": 18.65
     },
-    "relative_volume": "not verified",
-    "direct_market_breadth": "not verified",
-    "run_context_timestamp": "2026-12-14T18:30:39Z"
+    "relative_volume": "unverified",
+    "direct_market_breadth": "unverified current slot; RSP proxy",
+    "run_context_timestamp": "2026-12-14T19:27:39Z"
   },
   "last_end_of_day_data_quality": {
     "checked_at_utc": "2026-12-11T22:28:55.162Z",
@@ -8192,15 +8218,78 @@
     "VOO:sample_break:645.12",
     "VOO:stale_high252_context:-10"
   ],
-  "last_check_summary": "VOO external quote 644.41 and day low 642.70 breach confirmed configured third band lower edge 645 and Dec11 low 645.12 intraday, not daily close. Approx -10.02% vs stale Dec4 252 close high, not confirmed fresh drawdown signal. QQQ 637.22 and QQQM 262.07 remain below recovery levels but observed lows 634.33/261.23 above Dec10-11 lows. VIX rises, SOX negative (older sample), RSP negative, nominal yield eases. FGScore secondary 25 vs 27, official CNN unverified; no <25 at latest secondary observation. Plan conditional review only with verified prices and budget/risk, stabilization defer; prior VOO low breach invalidates prior stabilization premise. No new confirmed daily drop. Collector unchanged Dec4.",
-  "last_checked_at_utc": "2026-12-14T18:30:39Z",
-  "last_check_slot_et": "2026-12-14T13:30:00-05:00",
-  "notification_decision": "report_material_voo_band_break",
+  "last_check_summary": "No material new confirmed price event. VOO sampled 645.65 back inside third band after intraday low 642.70, no continuous rearm or daily recovery; QQQ and QQQM lows unchanged, still below recovery levels. FGScore secondary 24 vs 25, component timestamp 13:21 ET, official score/time and prior five trading sessions unverified; threshold is secondary only, no new buy decision. VIX eases 24.23 to 23.73; SOX and RSP negative, no broad reversal. Plan conditional review only, stabilization defer; budget/risk not established. No fresh collector drawdown or daily signal.",
+  "last_checked_at_utc": "2026-12-14T19:27:39Z",
+  "last_check_slot_et": "2026-12-14T14:30:00-05:00",
+  "notification_decision": "skip_no_material_new_confirmed_signal",
   "last_daily_reference_session_date": "2026-12-11",
-  "last_inspection_utc": "2026-12-14T18:30:39Z",
-  "last_inspection_kind": "2026-12-14_INTRADAY_EXTERNAL_VOO_BAND_BREAK_DATA_LIMIT",
+  "last_inspection_utc": "2026-12-14T19:27:39Z",
+  "last_inspection_kind": "2026-12-14_INTRADAY_EXTERNAL_NO_MATERIAL_CHANGE_DATA_LIMIT",
   "last_inspection_data_status": "external_intraday_only",
   "last_external_intraday": {
+    "observed_market_date": "2026-12-14",
+    "quote_provider": "StockAnalysis",
+    "quote_type": "external regular-session quote samples, not completed 5m bars",
+    "quotes": {
+      "QQQ": {
+        "price": 638.85,
+        "previous_close": 640.57,
+        "at_et": "2026-12-14T14:01:00-05:00",
+        "age_minutes": 26.65,
+        "pct": -0.26851085751752324,
+        "approx_drawdown_pct": -15.903164233393952,
+        "day_low": 634.33,
+        "day_high": 650.16,
+        "day_low_daily_pct": -0.974132413319384,
+        "day_low_drawdown_pct": -16.498167282098752,
+        "volume": 25291625,
+        "source_url": "https://stockanalysis.com/etf/qqq/"
+      },
+      "QQQM": {
+        "price": 262.59,
+        "previous_close": 263.72,
+        "at_et": "2026-12-14T14:18:00-05:00",
+        "age_minutes": 9.65,
+        "pct": -0.4284847565600103,
+        "approx_drawdown_pct": -16.041056464738336,
+        "day_low": 261.23,
+        "day_high": 267.69,
+        "day_low_daily_pct": -0.9441832246321891,
+        "day_low_drawdown_pct": -16.475894665766365,
+        "volume": 2581612,
+        "source_url": "https://stockanalysis.com/etf/qqqm/"
+      },
+      "VOO": {
+        "price": 645.65,
+        "previous_close": 648.43,
+        "at_et": "2026-12-14T14:09:00-05:00",
+        "age_minutes": 18.65,
+        "pct": -0.4287278503462222,
+        "approx_drawdown_pct": -9.850601927473502,
+        "day_low": 642.7,
+        "day_high": 654.1,
+        "day_low_daily_pct": -0.8836728713970565,
+        "day_low_drawdown_pct": -10.26249803885575,
+        "volume": 5034364,
+        "source_url": "https://stockanalysis.com/etf/voo/"
+      }
+    },
+    "quotes_not_same_instant": true,
+    "validated_as_same_day": true,
+    "confirmed_github_data": false,
+    "external_reference_session": "2026-12-11",
+    "high252_reference_session": "2026-12-04",
+    "intraday_touched_conditions": [
+      "VOO:below:third",
+      "VOO:sample_break:645.12",
+      "VOO:stale_high252_context:-10",
+      "VOO:sample_reclaim:645",
+      "VOO:sample_reclaim:645.12",
+      "CNN:secondary:below25"
+    ],
+    "note": "Sample prices available before nominal 14:30 slot; no continuous 15 minute recovery. Previous close on current quote pages matches saved Dec11 provider EOD; current fixed reference unverified."
+  },
+  "last_external_intraday_previous": {
     "observed_market_date": "2026-12-14",
     "quote_provider": "StockAnalysis",
     "quote_type": "external regular-session quote samples, not completed 5m bars",
@@ -8260,65 +8349,9 @@
     ],
     "note": "External previous day raw/adjusted close reconfirmed; VOO band and Dec11 low crossed intraday; old high reference context only, full corporate action guard unverified."
   },
-  "last_external_intraday_previous": {
-    "observed_market_date": "2026-12-14",
-    "quote_provider": "StockAnalysis",
-    "quote_type": "external regular-session quote samples, not completed 5m bars",
-    "quotes": {
-      "QQQ": {
-        "price": 635.13,
-        "previous_close": 640.57,
-        "at_et": "2026-12-14T12:30:00-05:00",
-        "age_minutes": 0.4166666666666667,
-        "pct": -0.8492436423810146,
-        "approx_drawdown_pct": -16.39285700799171,
-        "day_low": 635.13,
-        "day_high": 650.16,
-        "day_low_daily_pct": -0.8492436423810146,
-        "day_low_drawdown_pct": -16.39285700799171,
-        "volume": 19294628,
-        "source_url": "https://stockanalysis.com/etf/qqq/"
-      },
-      "QQQM": {
-        "price": 263.42,
-        "previous_close": 263.72,
-        "at_et": "2026-12-14T12:06:00-05:00",
-        "age_minutes": 24.416666666666668,
-        "pct": -0.11375701501592506,
-        "approx_drawdown_pct": -15.77567726852267,
-        "day_low": 262.93,
-        "day_high": 267.69,
-        "day_low_daily_pct": -0.2995601395419434,
-        "day_low_drawdown_pct": -15.932346914481311,
-        "volume": 1476461,
-        "source_url": "https://stockanalysis.com/etf/qqqm/history/"
-      },
-      "VOO": {
-        "price": 645.2,
-        "previous_close": 648.43,
-        "at_et": "2026-12-14T12:24:00-05:00",
-        "age_minutes": 6.416666666666667,
-        "pct": -0.49812624338786415,
-        "approx_drawdown_pct": -9.913433537684346,
-        "day_low": 645.2,
-        "day_high": 654.1,
-        "day_low_daily_pct": -0.49812624338786415,
-        "day_low_drawdown_pct": -9.913433537684346,
-        "volume": 3517859,
-        "source_url": "https://stockanalysis.com/etf/voo/"
-      }
-    },
-    "quotes_not_same_instant": true,
-    "validated_as_same_day": true,
-    "confirmed_github_data": false,
-    "external_reference_session": "2026-12-11",
-    "high252_reference_session": "2026-12-04",
-    "intraday_touched_conditions": [],
-    "note": "Latest available timestamped samples, not synchronized; prior day raw/adjusted close matches saved values; no verified fixed reference or corporate action guard, no new confirmed daily or drawdown trigger."
-  },
-  "next_check_condition": "Dec14 14:30 ET: VOO 642.70 hold or lower; reclaim 645 then 645.12/652.76/655; QQQ 634.33/631.66, reclaim 640.62/645.28; QQQM 261.23/260.11/259.90, reclaim 264.05/265.76. Dec14 daily close and Dec18 weekly close. Existing calendar: Oracle after close, Dec15 PPI, Dec16 retail sales/industrial production, Micron Dec17. Revalidate collector.",
+  "next_check_condition": "Dec14 15:30 ET: VOO hold 645/645.12 or retest 642.70; QQQ 634.33/631.66, reclaim 640.62/645.28; QQQM 261.23/260.11/259.90, reclaim 264.05/265.76. Daily close 17:30 ET; weekly Dec18. Recheck official sentiment, collector, existing Oracle/PPI calendar.",
   "delivery_status": "unverified",
-  "last_assessment_report_decision": "report_material_voo_band_break",
+  "last_assessment_report_decision": "skip_no_material_new_confirmed_signal",
   "last_external_review_session": "2026-12-14",
   "last_external_active_conditions": [
     "QQQM:below:first",
@@ -8326,7 +8359,7 @@
     "QQQM:below:third",
     "VOO:below:first",
     "VOO:below:second",
-    "VOO:below:third"
+    "VOO:band:third"
   ],
   "pending_early_close_review": {
     "session": "2026-11-27",
