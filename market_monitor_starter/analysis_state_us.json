@@ -5,613 +5,42 @@
   "last_reference_session": "2026-12-04",
   "last_config_revision": "2026-10-19.1",
   "last_price_by_symbol": {
-    "QQQ": 635.13,
-    "QQQM": 263.42,
-    "VOO": 645.2
+    "QQQ": 637.22,
+    "QQQM": 262.07,
+    "VOO": 644.41
   },
   "last_active_conditions": [
-    "QQQ:high252:-10",
     "QQQM:below:first",
     "QQQM:below:second",
     "QQQM:below:third",
     "VOO:below:first",
     "VOO:below:second",
-    "VOO:band:third"
+    "VOO:below:third"
   ],
-  "current_judgment": "External Dec14 regular-session quote samples show morning gains reversed to losses; all three new intraday lows vs 11:30, QQQ 640.62 and QQQM 264.05 lost, VOO 645.20 near third-band lower edge 645 (not breached), prior-session lows intact. No new -2/-3/-5% threshold in observed samples; stale high252 reference cannot confirm new drawdown trigger. RSP and SOX negative, VIX higher, 10y nominal lower; FGScore secondary 27 vs 28, CNN original unverified. Plan conditional review only subject to budget/risk and verification; stabilization defer, morning recovery evidence weakened. Collector Dec4 stale; last run Saturday Dec12 collect success but storage/deploy skipped.",
-  "next_conditions": "Dec14 13:30 ET: QQQ 635.13/631.66, reclaim 640.62/645.28; QQQM 262.93/260.11/259.90, reclaim 264.05/265.76; VOO 645.20/645.12/645/644.58 (stale high reference), reclaim 652.76/655. Previous-session low break invalidates stabilization hypothesis; Dec14 daily close, Dec18 weekly close. Oracle after close, Dec15 PPI, Dec16 retail sales/industrial production. Revalidate collector.",
-  "last_report_prepared_utc": "2026-12-14T17:30:25Z",
-  "last_report_kind": "2026-12-14_INTRADAY_EXTERNAL_RISK_REVERSAL_DATA_LIMIT",
+  "current_judgment": "VOO external quote 644.41 and day low 642.70 breach confirmed configured third band lower edge 645 and Dec11 low 645.12 intraday, not daily close. Approx -10.02% vs stale Dec4 252 close high, not confirmed fresh drawdown signal. QQQ 637.22 and QQQM 262.07 remain below recovery levels but observed lows 634.33/261.23 above Dec10-11 lows. VIX rises, SOX negative (older sample), RSP negative, nominal yield eases. FGScore secondary 25 vs 27, official CNN unverified; no <25 at latest secondary observation. Plan conditional review only with verified prices and budget/risk, stabilization defer; prior VOO low breach invalidates prior stabilization premise. No new confirmed daily drop. Collector unchanged Dec4.",
+  "next_conditions": "Dec14 14:30 ET: VOO 642.70 hold or lower; reclaim 645 then 645.12/652.76/655; QQQ 634.33/631.66, reclaim 640.62/645.28; QQQM 261.23/260.11/259.90, reclaim 264.05/265.76. Dec14 daily close and Dec18 weekly close. Existing calendar: Oracle after close, Dec15 PPI, Dec16 retail sales/industrial production, Micron Dec17. Revalidate collector.",
+  "last_report_prepared_utc": "2026-12-14T18:30:39Z",
+  "last_report_kind": "2026-12-14_INTRADAY_EXTERNAL_VOO_BAND_BREAK_DATA_LIMIT",
   "last_report_condition_ids": [
-    "QQQ:sample_recovery_lost:640.62",
-    "QQQM:sample_recovery_lost:264.05",
-    "VOO:approach:645",
-    "US:morning_reversal"
+    "VOO:below:third",
+    "VOO:sample_break:645.12",
+    "VOO:stale_high252_context:-10"
   ],
   "last_end_of_day_review_session": "2026-12-11",
   "rearm_status": "not_implemented_no_continuous_detector",
   "notification_delivery_status": "unverified",
   "low_frequency_cache": {
     "CNN_FEAR_GREED": {
-      "value": 10,
-      "band": "극단적 공포 (<25)",
-      "as_of_et": "2026-11-20 US market date; FGScore factor market timestamp 2026-11-20 16:30 EST, not independently verified CNN original publication",
-      "source_url": "https://fgscore.com/en/markets/sp500",
-      "source_type": "Two third-party mirrors displaying CNN US STOCK Fear & Greed Index, not cryptocurrency",
-      "observed_at_utc": "2026-11-20T22:34:38.064Z",
-      "previous_cached_value": 19,
-      "previous_cached_as_of_et": "2026-11-03 15:45 EST prior third-party factor timestamp",
-      "direction": "Original CNN exact prev-day change UNVERIFIED: FGScore '1 day ago'=10, GuruTrack 'prev close'=19; secondary sites differ on prior comparator; both current 10",
-      "recent_five_trading_days": "verified aligned CNN original 5-session series unavailable",
-      "refresh_condition": "After verified CNN original publication or time-aligned comparable next-close readings",
-      "last_reliable_cached_value": 31,
-      "last_reliable_cached_as_of_et": "2026-10-30T09:37:00-04:00",
-      "latest_verification_status": "Official page inaccessible; secondary FGScore unchanged 25, 12:33 EST component time; official current/prior/five-day unverified",
-      "conflicting_other_url": "https://fgscore.com/en",
-      "conflicting_as_of_et": "2026-10-30T16:27:00-04:00",
-      "conflicting_detail_value": 26,
-      "conflicting_summary_value": 24,
-      "conflicting_sources": [
-        "https://fgscore.com/en/markets/sp500",
-        "https://fgscore.com/en",
-        "https://www.finhacker.cz/en/fear-and-greed-index-historical-%20data-and-chart/",
-        "https://www.benzinga.com/markets/market-summary/26/11/62903627/dow-jumps-over-1500-points-after-midterms-investor-sentiment-improves-greed-index-moves-to-fear-zone",
-        "https://www.cnn.com/markets/fear-and-greed",
-        "https://gurutrack.ai/en/sentiment"
-      ],
-      "last_checked_at_utc": "2026-12-11T19:29:26Z",
-      "page_market_components_timestamp_et": "2026-11-03 15:45 EST",
-      "index_publication_timestamp_verified": false,
-      "conflicting_detail_values_seen": [
-        19,
-        22
-      ],
-      "conflicting_summary_values_seen": [
-        24,
-        29
-      ],
-      "secondary_nov04_value": 28,
-      "secondary_nov04_band": "공포 (25~44)",
-      "secondary_nov04_page_updated_et": "2026-11-04 10:56 EST",
-      "secondary_nov04_source_url": "https://www.finhacker.cz/en/fear-and-greed-index-historical-%20data-and-chart/",
-      "secondary_nov04_checked_at_utc": "2026-11-04T16:27:52.246Z",
-      "secondary_nov05_conflicting_values": [
-        27,
-        35
-      ],
-      "no_new_verified_original_score": true,
-      "latest_current_verified": false,
-      "latest_current_unverified_reason": "CNN primary inaccessible; both secondary mirrors agree on 10/100 but exact CNN original publication time and previous 5 sessions not independently verified.",
-      "latest_secondary_nov06": {
-        "score": 20,
-        "band": "극단적 공포",
-        "site_displayed_date": "2026-11-06",
-        "source_url": "https://fgscore.com/en/markets/sp500",
-        "site_previous_day_score": 20,
-        "other_secondary_url": "https://www.finhacker.cz/en/fear-and-greed-index-historical-%20data-and-chart/",
-        "other_secondary_value": 20,
-        "other_secondary_display_updated": "2026-11-06 03:43 EST",
-        "as_of_exact_market_time": "unverified",
-        "original_CNN_reading_directly_confirmed": false,
-        "comparison_quality": "same-site reports unchanged since Nov05, but original and cross-source time alignment unverified",
-        "observed_at_utc": "2026-11-06T16:32:49Z",
-        "refresh_condition": "new verified original update or comparable historical data"
-      },
-      "latest_secondary_evidence": {
-        "score": 20,
-        "band": "극단적 공포",
-        "as_of_market_session": "2026-11-05",
-        "previous_score": 34,
-        "article_published_et": "2026-11-06 02:19 EST",
-        "source_url": "https://www.benzinga.com/markets/market-summary/26/11/62967148/nasdaq-tumbles-5-5-as-ai-stocks-crater-investor-sentiment-weakens-fear-greed-index-moves-to-extreme-fear-zone",
-        "original_CNN_confirmed": false,
-        "nov06_eod_primary_score": "unverified",
-        "comparable_five_session_history": "unverified",
-        "checked_at_utc": "2026-11-06T22:30:39.713Z",
-        "refresh_condition": "new verified original CNN release or comparable data"
-      },
-      "latest_secondary_nov09": {
-        "score": 24,
-        "band": "극단적 공포",
-        "displayed_market_date": "2026-11-09",
-        "factor_timestamp_et": "2026-11-09 08:45 EST (factor calculation time; NOT confirmed headline publication)",
-        "sources": [
-          "https://fgscore.com/en/markets/sp500",
-          "https://gurutrack.ai/en/sentiment"
-        ],
-        "comparison_conflict": "fgscore prior-day 24 unchanged; GuruTrack prev-close 22. Primary CNN inaccessible; point-change direction unverified; last 5 comparable session scores unavailable.",
-        "source_type": "Third-party CNN US stock market index replicas; crypto excluded",
-        "checked_at_utc": "2026-11-09T15:35:45.881Z",
-        "refresh_condition": "New original CNN headline publication or consistent-source comparable previous and 5-session readings"
-      },
-      "latest_secondary_nov09_1530": {
-        "score_on_fgscore": 31,
-        "score_on_gurutrack": 32,
-        "band": "공포",
-        "factor_timestamp_et": "2026-11-09 14:02 EST from fgscore; not independently confirmed CNN headline publication",
-        "previous_comparable_day": "unverified: fgscore displays '1 day ago'=31 and Gurutrack prev close=22; sources disagree",
-        "recent_five_sessions": "unverified",
-        "cnn_original_access": "robots denied",
-        "source_urls": [
-          "https://fgscore.com/en/markets/sp500",
-          "https://gurutrack.ai/en/sentiment",
-          "https://www.cnn.com/markets/fear-and-greed"
-        ],
-        "checked_at_utc": "2026-11-09T20:37:24.616Z",
-        "refresh_condition": "New verifiable CNN original publication/time or comparable same-source closing history",
-        "not_independent_from_vix": true
-      },
-      "latest_secondary_nov11_1130": {
-        "score": 37,
-        "classification": "Fear / 공포 25-44",
-        "time_et": "2026-11-11 10:43 EST component timestamp (NOT CNN original headline publish time)",
-        "source_urls": [
-          "https://fgscore.com/en/markets/sp500",
-          "https://gurutrack.ai/en/sentiment"
-        ],
-        "site_previous_scores_conflict": "fgscore 37 same as current; GuruTrack prev close 34; no validated day-over-day direction",
-        "five_session_history": "not independently verified",
-        "original_access": "restricted",
-        "last_checked_at_utc": "2026-11-11T16:30:27.119Z",
-        "refresh_condition": "New verifiable original CNN index score or comparable same-source history",
-        "not_independent_from_vix": true
-      },
-      "latest_secondary_nov11_1230": {
-        "fgscore_current": 38,
-        "gurutrack_current": 37,
-        "classification": "Fear / 공포",
-        "fgscore_factor_timestamp_et": "2026-11-11 11:42 EST (factor timestamp not CNN original publication)",
-        "fgscore_same_site_one_day_ago": 37,
-        "gurutrack_previous_close": 34,
-        "current_sources_disagree": true,
-        "original_CNN_directly_verified": false,
-        "comparable_prior_five_sessions_verified": false,
-        "change_direction": "unverified CNN original, conflicting secondary same-day values; fgscore internally reports +1 but not an independently verified original day change",
-        "source_urls": [
-          "https://fgscore.com/en/markets/sp500",
-          "https://gurutrack.ai/en/sentiment"
-        ],
-        "observed_at_utc": "2026-11-11T17:31:30.366Z",
-        "refresh_condition": "New original CNN timestamp/score or verified comparable prior observations",
-        "not_independent_of_vix": true
-      },
-      "latest_secondary_nov11_1330": {
-        "fgscore_current": 38,
-        "gurutrack_current": 38,
-        "classification": "Fear (25-44)",
-        "fgscore_factor_timestamp_et": "2026-11-11 12:44 EST (factor, not CNN original headline publication)",
-        "fgscore_same_site_one_day_ago": 38,
-        "gurutrack_previous_close": 34,
-        "comparison_direction": "unverified",
-        "original_CNN_publication_time_verified": false,
-        "comparable_recent_five_sessions_verified": false,
-        "source_urls": [
-          "https://fgscore.com/en/markets/sp500",
-          "https://gurutrack.ai/en/sentiment",
-          "https://www.cnn.com/markets/fear-and-greed"
-        ],
-        "checked_at_utc": "2026-11-11T18:30:06.618Z",
-        "refresh_condition": "New original publication/score or comparable history"
-      },
-      "latest_secondary_nov12_1030": {
-        "fgscore_current": 39,
-        "gurutrack_current": 38,
-        "classification": "Fear / 공포 (25-44)",
-        "factor_timestamp_et": "2026-11-12 09:49 EST on fgscore, factor timestamp not original CNN headline release",
-        "fgscore_display_previous": 39,
-        "guru_track_previous_close": 37,
-        "direction": "unverified: secondary sources conflict on present and previous comparison",
-        "comparable_five_sessions": "unverified",
-        "original_CNN_publication_verified": false,
-        "source_urls": [
-          "https://fgscore.com/en/markets/sp500",
-          "https://gurutrack.ai/en/sentiment"
-        ],
-        "checked_at_utc": "2026-11-12T15:33:08Z",
-        "refresh_condition": "new original CNN score with verified timestamp or same-method comparable history",
-        "not_independent_of_vix": true
-      },
-      "latest_secondary_nov12_1330": {
-        "score_fgscore": 43,
-        "score_gurutrack": 43,
-        "band": "공포 (25~44)",
-        "factor_timestamp_et": "2026-11-12 12:50 EST (fgscore component time, not original CNN publish time)",
-        "fgscore_one_day_ago": 43,
-        "gurutrack_previous_close": 37,
-        "direction": "Not reliably verified; secondary site prior-day comparators disagree; older intra-day 38-39 not strictly comparable; CNN original inaccessible",
-        "last_five_sessions": "unverified comparable original values",
-        "sources": [
-          "https://fgscore.com/en/markets/sp500",
-          "https://gurutrack.ai/en/sentiment"
-        ],
-        "observed_at_utc": "2026-11-12T18:29:53.180Z",
-        "refresh_condition": "Next verifiable original CNN release or aligned comparable historical series",
-        "not_independent_from_VIX": true
-      },
-      "latest_secondary_nov12_1430": {
-        "fgscore_current": 42,
-        "gurutrack_current": 43,
-        "classification": "공포(25-44)",
-        "fgscore_factor_timestamp_et": "2026-11-12 13:50 EST (component factor, NOT CNN index headline publication)",
-        "fgscore_same_site_one_day_ago": 42,
-        "gurutrack_previous_close": 37,
-        "original_CNN_publication_time_verified": false,
-        "original_CNN_latest_score_verified": false,
-        "comparable_previous_and_five_sessions_verified": false,
-        "sources": [
-          "https://fgscore.com/en/markets/sp500",
-          "https://gurutrack.ai/en/sentiment"
-        ],
-        "checked_at_utc": "2026-11-12T19:30:14.551Z",
-        "refresh_condition": "New verified original or consistent-source comparable history"
-      },
-      "latest_secondary_nov12_1530": {
-        "fgscore_current": 41,
-        "gurutrack_current": 43,
-        "band": "Fear / 공포 (25-44)",
-        "fgscore_factor_timestamp_et": "2026-11-12 14:50 EST, NOT original CNN publish time",
-        "fgscore_site_prior": 41,
-        "gurutrack_prev_close": 37,
-        "comparison_direction": "unverified: sources current/prior conflict; cannot establish comparable original index trend",
-        "original_cnn_access": "restricted",
-        "recent_five_sessions": "not verified",
-        "sources": [
-          "https://fgscore.com/en/markets/sp500",
-          "https://gurutrack.ai/en/sentiment",
-          "https://www.cnn.com/markets/fear-and-greed"
-        ],
-        "observed_at_utc": "2026-11-12T20:33:59Z",
-        "refresh_condition": "new independently verified original score, timestamp or comparable same-method history",
-        "vix_overlap": true
-      },
-      "latest_secondary_nov13_1030": {
-        "fgscore_score": 41,
-        "gurutrack_score": 41,
-        "band": "Fear 25-44",
-        "fgscore_factor_timestamp_et": "2026-11-13 09:57 EST",
-        "fgscore_previous": 41,
-        "gurutrack_previous_close": 40,
-        "one_week_ago_both": 24,
-        "original_cnn_access": "robots restricted",
-        "same_site_intraday_change_direction": "unverified day-over-day due to comparability disagreement",
-        "recent_five_sessions": "not independently verified",
-        "urls": [
-          "https://fgscore.com/en/markets/sp500",
-          "https://gurutrack.ai/en/sentiment"
-        ],
-        "observed_at_utc": "2026-11-13T15:30:49Z",
-        "refresh_condition": "New verified original CNN reading or reliable same-period history",
-        "overlaps_with_vix": true
-      },
-      "latest_secondary_nov13_1130": {
-        "fgscore": 37,
-        "fgscore_market_factor_asof_et": "2026-11-13 10:57 EST (latest subindicator, NOT CNN index headline publication time)",
-        "gurutrack": 41,
-        "classification": "공포 25-44",
-        "previous_day_comparable": "unverified: fgscore 37 vs gurutrack 40",
-        "five_comparable_sessions": "unverified",
-        "verified_primary": false,
-        "source_urls": [
-          "https://fgscore.com/en/markets/sp500",
-          "https://gurutrack.ai/en/sentiment",
-          "https://www.cnn.com/markets/fear-and-greed"
-        ],
-        "observed_at_utc": "2026-11-13T16:29:45.926Z",
-        "refresh_condition": "CNN original verified or same-source comparable next observation"
-      },
-      "latest_secondary_nov13_1230": {
-        "fgscore": 37,
-        "gurutrack": 40,
-        "band": "공포 25~44",
-        "fgscore_factor_time": "2026-11-13 11:57 EST; component time only, not CNN headline publication",
-        "fgscore_site_prior": 37,
-        "gurutrack_prior_close": 40,
-        "original_cnn_verified": false,
-        "direction": "unverified CNN original; secondary sites differ and prior-day timestamps/methods not aligned",
-        "recent_five_sessions": "unverified",
-        "source_urls": [
-          "https://fgscore.com/en/markets/sp500",
-          "https://gurutrack.ai/en/sentiment",
-          "https://www.cnn.com/markets/fear-and-greed"
-        ],
-        "checked_at_utc": "2026-11-13T17:29:06.334Z",
-        "refresh_condition": "New verifiable original release or comparable same-method history",
-        "not_independent_of_VIX": true
-      },
-      "latest_secondary_nov13_1330": {
-        "fgscore": 38,
-        "gurutrack": 37,
-        "band": "Fear / 공포 (25-44)",
-        "component_timestamp_et": "2026-11-13 12:57 EST from fgscore component market snapshot, not CNN original publication",
-        "fgscore_one_day_ago": 38,
-        "gurutrack_prev_close": 40,
-        "same_source_comparison_status": "Not safely comparable as confirmed CNN release; secondary sources disagree on current and prior values",
-        "five_session_comparable_history_verified": false,
-        "cnn_original_verified": false,
-        "sources": [
-          "https://fgscore.com/en/markets/sp500",
-          "https://gurutrack.ai/en/sentiment"
-        ],
-        "observed_at_utc": "2026-11-13T18:35:25.159Z",
-        "refresh_condition": "new verified CNN original score/time or comparable closing-history update",
-        "not_independent_from_VIX": true
-      },
-      "latest_secondary_nov13_1430": {
-        "fgscore": 38,
-        "gurutrack": 37,
-        "band": "Fear / 공포 25-44",
-        "fgscore_component_timestamp_et": "2026-11-13 13:56 EST (subindicator timestamp, not original CNN publication)",
-        "fgscore_same_site_previous": 38,
-        "gurutrack_prev_close": 40,
-        "cnn_primary_direct_check": "robots.txt denied",
-        "comparable_prev_and_five_days": "unverified original or aligned score series",
-        "direction": "unverified",
-        "sources": [
-          "https://fgscore.com/en/markets/sp500",
-          "https://gurutrack.ai/en/sentiment",
-          "https://www.cnn.com/markets/fear-and-greed"
-        ],
-        "refresh_condition": "Verified original CNN release/time or consistent comparable confirmed closing history",
-        "not_independent_of_vix": true
-      },
-      "latest_secondary_nov13_1530": {
-        "fgscore": 39,
-        "gurutrack": 38,
-        "classification": "Fear (25-44)",
-        "fgscore_component_timestamp_et": "2026-11-13 14:58 EST",
-        "fgscore_site_prior": 39,
-        "gurutrack_prior_close": 40,
-        "original_cnn_publication_verified": false,
-        "direction": "unverified: original inaccessible; secondary sites disagree and their comparator clocks differ",
-        "comparable_recent_five_sessions": "unverified",
-        "sources": [
-          "https://fgscore.com/en/markets/sp500",
-          "https://gurutrack.ai/en/sentiment",
-          "https://www.cnn.com/markets/fear-and-greed"
-        ],
-        "observed_at_utc": "2026-11-13T20:33:20Z",
-        "refresh_condition": "verified original CNN release or time-aligned comparable prior/five-session history",
-        "not_independent_of_vix": true
-      },
-      "latest_secondary_nov13_eod": {
-        "fgscore": 39,
-        "gurutrack": 38,
-        "band": "공포 (25-44)",
-        "fgscore_factor_time_et": "2026-11-13 16:43 EST latest displayed market factor, not verified original CNN headline publish time",
-        "fgscore_previous_one_day": 39,
-        "gurutrack_previous_close": 40,
-        "comparison_direction": "unverified as primary original & aligned comparable prior/5 sessions not confirmed; third-party current and prior values conflict",
-        "five_comparable_sessions_verified": false,
-        "original_cnn_verified": false,
-        "sources": [
-          "https://fgscore.com/en/markets/sp500",
-          "https://gurutrack.ai/en/sentiment",
-          "https://www.cnn.com/markets/fear-and-greed"
-        ],
-        "checked_at_utc": "2026-11-13T22:31:33.106Z",
-        "refresh_condition": "Verified primary new publication or aligned same-method historical series",
-        "overlap_with_vix": true
-      },
-      "latest_secondary_nov16_1130": {
-        "fgscore": 34,
-        "gurutrack": 38,
-        "classification": "Fear / 공포 (25-44)",
-        "fgscore_factor_timestamp_et": "2026-11-16 10:58 EST (factor timestamp not CNN index original publication)",
-        "fgscore_previous_displayed": 35,
-        "gurutrack_previous_close": 39,
-        "original_cnn_verified": false,
-        "direction": "unverified due secondary disagreement and unverified original timestamp; both report Fear",
-        "comparable_last_five_sessions_verified": false,
-        "source_urls": [
-          "https://fgscore.com/en/markets/sp500",
-          "https://gurutrack.ai/en/sentiment",
-          "https://www.cnn.com/markets/fear-and-greed"
-        ],
-        "checked_at_utc": "2026-11-16T16:34:06.770Z",
-        "refresh_condition": "New confirmed CNN original publication or aligned comparable history",
-        "not_independent_of_vix": true
-      },
-      "latest_secondary_nov16_1330": {
-        "fgscore_score": 34,
-        "gurutrack_score": 36,
-        "classification": "공포 / Fear (25-44)",
-        "fgscore_latest_factor_et": "2026-11-16 12:58 EST (component timestamp only, not CNN headline publication)",
-        "gurutrack_daily_asof": "2026-11-16 (daily, no exact publication time)",
-        "current_comparison": "Secondary sources disagree; no confirmed CNN headline or comparable 5-session original trend.",
-        "previous_close_gurutrack": 39,
-        "fgscore_one_day_ago": 34,
-        "source_urls": [
-          "https://fgscore.com/en/markets/sp500",
-          "https://gurutrack.ai/en/sentiment"
-        ],
-        "observed_at_utc": "2026-11-16T18:35:45.350Z",
-        "refresh_condition": "New verified CNN original update/time or same-source reliable prior 5-session history",
-        "not_independent_of_vix": true
-      },
-      "latest_secondary_nov16_1430": {
-        "fgscore_score": 31,
-        "gurutrack_score": 35,
-        "band": "Fear (25-44)",
-        "fgscore_market_factor_timestamp_et": "2026-11-16 13:58 EST (component timestamp, not verified CNN headline publication)",
-        "gurutrack_as_of_date": "2026-11-16 (exact index timestamp unknown)",
-        "direction": "unverified: secondary latest points and previous-day comparators disagree",
-        "verified_original_CNN_score": false,
-        "verified_recent_five_sessions": false,
-        "urls": [
-          "https://fgscore.com/en/markets/sp500",
-          "https://gurutrack.ai/en/sentiment",
-          "https://www.cnn.com/markets/fear-and-greed"
-        ],
-        "observed_at_utc": "2026-11-16T19:31:46.033Z",
-        "refresh_condition": "Next original verified publication or internally aligned five-trading-day series",
-        "not_independent_of_VIX": true
-      },
-      "latest_secondary_nov17_1330": {
-        "fgscore": 23,
-        "gurutrack": 24,
-        "band": "Extreme Fear / 극단적 공포 (<25)",
-        "fgscore_component_timestamp_et": "2026-11-17 12:09 EST (subindicator observation, not verified original CNN publication)",
-        "gurutrack_date": "2026-11-17 (daily, time not supplied)",
-        "fgscore_site_previous": 23,
-        "gurutrack_previous_close": 31,
-        "comparison_direction": "unverified due to conflicting secondary values and different comparison clocks",
-        "comparable_five_sessions": "unverified",
-        "original_cnn_verified": false,
-        "urls": [
-          "https://fgscore.com/en/markets/sp500",
-          "https://gurutrack.ai/en/sentiment",
-          "https://www.cnn.com/markets/fear-and-greed"
-        ],
-        "observed_at_utc": "2026-11-17T18:30:47.927Z",
-        "refresh_condition": "new verified original CNN publication or consistent timestamped comparable closing series; do not relabel repeated below25 as new signal",
-        "not_independent_of_vix": true
-      },
-      "latest_secondary_nov17_1430": {
-        "fgscore": 25,
-        "gurutrack": 25,
-        "band": "공포 / Fear 25~44 (user interest extreme-fear criterion is <25)",
-        "fgscore_factor_timestamp_et": "2026-11-17 13:10 EST; market factor, NOT primary CNN headline publication",
-        "source_urls": [
-          "https://fgscore.com/en/markets/sp500",
-          "https://gurutrack.ai/en/sentiment"
-        ],
-        "fgscore_site_one_day_ago": 25,
-        "gurutrack_prev_close": 31,
-        "previous_intraday_secondary_readings": "13:30 ET secondary 23/24; different secondary snapshot times, so no verified underlying index or primary CNN recovery",
-        "direction": "Not confirmed; third-party previous-day comparators disagree and original CNN publication unverified",
-        "recent_five_sessions": "Unverified",
-        "checked_at_utc": "2026-11-17T19:34:35Z",
-        "refresh_condition": "New verified original CNN release or aligned same-source prior and five-day history",
-        "do_not_double_count_vix": true
-      },
-      "latest_secondary_nov18_1130": {
-        "fgscore_score": 26,
-        "gurutrack_score": 26,
-        "classification": "Fear / 공포 (25-44)",
-        "market_component_timestamp_et": "2026-11-18 10:20 EST, third-party component timestamp NOT verified CNN original publication time",
-        "fgscore_one_day_ago": 26,
-        "gurutrack_prev_close": 25,
-        "comparison_direction": "unverified; secondary previous-day comparator conflict",
-        "recent_five_sessions": "unverified aligned series; one-week ago 36 on both secondaries, but not a verified 5-session close sequence",
-        "cnn_original_read": "robots restricted",
-        "sources": [
-          "https://fgscore.com/en/markets/sp500",
-          "https://gurutrack.ai/en/sentiment"
-        ],
-        "observed_at_utc": "2026-11-18T16:31:04.478Z",
-        "refresh_condition": "new confirmed CNN original score/time or aligned same-method historical close",
-        "overlap_with_vix": true
-      },
-      "latest_secondary_nov20_1030": {
-        "fgscore_score": 17,
-        "gurutrack_score": 15,
-        "band": "극단적 공포 (<25)",
-        "fgscore_factor_timestamp_et": "2026-11-20 09:45 EST (market component, NOT CNN headline publication)",
-        "fgscore_display_previous": 17,
-        "gurutrack_previous_close": 19,
-        "weekly_comparison_fgscore": 37,
-        "gurutrack_week_ago": 37,
-        "original_CNN_publication_time_verified": false,
-        "primary_score_verified": false,
-        "aligned_prior_five_sessions_verified": false,
-        "direction": "Secondary sources differ for current 17 vs15; GuruTrack reports 19 prior close and FGScore reports 17 one day ago; cannot assert comparable primary point change. <=15 only one secondary; concentration review unconfirmed.",
-        "source_urls": [
-          "https://fgscore.com/en/markets/sp500",
-          "https://gurutrack.ai/en/sentiment",
-          "https://www.cnn.com/markets/fear-and-greed"
-        ],
-        "observed_at_utc": "2026-11-20T15:32:29.337Z",
-        "refresh_condition": "verified new CNN original score/time and aligned 5-session history, or next daily secondary update",
-        "non_independent_from_VIX": true
-      },
-      "latest_secondary_nov20_1130": {
-        "source_1": "https://fgscore.com/en/markets/sp500",
-        "score_1": 14,
-        "source_1_factor_timestamp_et": "2026-11-20 10:45 EST (market factor timestamp; NOT CNN headline publication time)",
-        "source_1_displayed_one_day_ago": 14,
-        "source_2": "https://gurutrack.ai/en/sentiment",
-        "score_2": 15,
-        "source_2_display_date": "2026-11-20",
-        "source_2_previous_close": 19,
-        "band": "Extreme Fear / 극단적 공포 (<25), both third-party scores <=15",
-        "original_cnn_score_verified": false,
-        "comparable_previous_and_recent_five_sessions_verified": false,
-        "comparison_direction": "Unverified: different providers and snapshot cycles; cannot treat same-page factors as minute-by-minute official changes",
-        "verified_ETF_price_stabilization": false,
-        "not_independent_of_vix": true,
-        "checked_at_utc": "2026-11-20T16:30:39Z",
-        "refresh_condition": "Original CNN publication with matching date/time or comparable same-method history; otherwise avoid claiming fresh every hour"
-      },
-      "latest_secondary_nov20_1230": {
-        "fgscore": 12,
-        "fgscore_factor_market_timestamp_et": "2026-11-20 11:44 EST (last component, NOT CNN official index publication)",
-        "fgscore_site_one_day_ago": 12,
-        "gurutrack": 16,
-        "gurutrack_display_date": "2026-11-20",
-        "gurutrack_prev_close": 19,
-        "classification": "both extreme fear (<25), <=15 only on FGScore secondary, not confirmed original",
-        "original_cnn_score_verified": false,
-        "original_cnn_publication_time_verified": false,
-        "comparable_original_previous_and_five_sessions_verified": false,
-        "change_direction": "unverified; provider values and update frequencies differ",
-        "source_urls": [
-          "https://fgscore.com/en/markets/sp500",
-          "https://gurutrack.ai/en/sentiment",
-          "https://www.cnn.com/markets/fear-and-greed"
-        ],
-        "observed_at_utc": "2026-11-20T17:30:43.997Z",
-        "refresh_condition": "next actual CNN release with aligned comparable time/history; do not treat repeated extreme fear as fresh buy signal",
-        "overlaps_with_vix": true
-      },
-      "latest_secondary_nov20_1530": {
-        "fgscore_secondary_value": 10,
-        "gurutrack_secondary_value": 11,
-        "classification": "극단적 공포; <=15 집중 검토 (already met in prior check)",
-        "fgscore_factor_timestamp_et": "2026-11-20 14:44 EST; factor data time only, NOT original CNN index publication",
-        "gurutrack_display_market_date": "2026-11-20",
-        "original_cnn_verified": false,
-        "previous_comparable_session_score": "unverified: FGScore 1day ago 10 vs GuruTrack prev close 19",
-        "last_five_comparable_sessions": "unverified",
-        "price_stabilization_confirmation": "unavailable: no new ETF own prices",
-        "source_urls": [
-          "https://fgscore.com/en/markets/sp500",
-          "https://gurutrack.ai/en/sentiment",
-          "https://www.cnn.com/markets/fear-and-greed"
-        ],
-        "checked_at_utc": "2026-11-20T20:25:49Z",
-        "refresh_condition": "New verifiable CNN publication or comparable original history; do not count VIX twice"
-      },
-      "latest_secondary_nov20_eod": {
-        "fgscore": 10,
-        "gurutrack": 10,
-        "band": "극단적 공포",
-        "gurutrack_prior_close": 19,
-        "fgscore_display_prior": 10,
-        "fgscore_factor_asof_et": "2026-11-20 16:30 EST (latest component, not CNN original headline publish)",
-        "current_date": "2026-11-20",
-        "direction": "Cannot assert verified CNN original day-to-day decline because secondary sites conflict about previous score",
-        "urls": [
-          "https://fgscore.com/en/markets/sp500",
-          "https://gurutrack.ai/en/sentiment",
-          "https://www.cnn.com/markets/fear-and-greed"
-        ],
-        "checked_utc": "2026-11-20T22:34:38.064Z",
-        "updated_condition": "new independently verified original CNN score or aligned closing values",
-        "duplicate_vix_risk": true
-      },
-      "latest_secondary_dec11_1430": {
-        "value": 25,
-        "band": "Fear",
-        "source_url": "https://fgscore.com/en/markets/sp500",
-        "source_type": "secondary CNN index display; official original inaccessible",
-        "as_of_et": "2026-12-11 12:33 EST factor timestamp, not official publication",
-        "observed_at_utc": "2026-12-11T19:29:26Z",
-        "previous_cached_value": 25,
-        "previous_cached_as_of_et": "2026-12-11 11:32 EST",
-        "direction": "secondary unchanged, no new threshold; official prior session and five-session comparisons unverified",
-        "recent_five_trading_days": "unverified; secondary one week ago 34",
-        "refresh_condition": "verified primary or new secondary timestamp"
-      }
+      "value": 25,
+      "stage": "Fear",
+      "source": "https://fgscore.com/en/markets/sp500",
+      "observed_at": "2026-12-14T12:21:00-05:00",
+      "checked_at_utc": "2026-12-14T18:30:39Z",
+      "previous_sample": 27,
+      "one_week_ago": 31,
+      "official_cnn_verified": false,
+      "prior_session_and_five_session_comparison": "unverified",
+      "refresh_condition": "new timestamped publication only"
     },
     "DATA_QUALITY": {
       "checked_at_utc": "2026-11-26T15:34:06Z",
@@ -8471,20 +7900,55 @@
       "relative_volume": "not verified",
       "direct_market_breadth": "not verified",
       "run_context_timestamp": "2026-12-14T17:30:25Z"
+    },
+    "US_RISK_2026_12_14_1330": {
+      "checked_at_utc": "2026-12-14T18:30:39Z",
+      "vix": {
+        "value": 24.23,
+        "at_et": "13:08:46",
+        "source": "https://www.investing.com/indices/volatility-s-p-500"
+      },
+      "sox": {
+        "pct": -1.32,
+        "at_et": "12:38:04",
+        "source": "https://www.investing.com/indices/phlx-semiconductor",
+        "note": "older than 45min at check"
+      },
+      "rsp": {
+        "pct": -0.28,
+        "at_et": "13:25",
+        "source": "https://stockanalysis.com/etf/rsp/",
+        "proxy": true
+      },
+      "nominal10y": {
+        "value": 4.845,
+        "at_et": "13:14:04",
+        "source": "https://www.investing.com/rates-bonds/u.s.-10-year-bond-yield"
+      },
+      "real10y": {
+        "value": 2.8,
+        "date": "2026-12-10",
+        "source": "https://fred.stlouisfed.org/series/DFII10"
+      },
+      "vxn": {
+        "value": 31.02,
+        "date": "2026-12-11",
+        "source": "https://fred.stlouisfed.org/series/VXNCLS"
+      },
+      "refresh_condition": "next eligible check for intraday, daily series on new publication"
     }
   },
   "privacy": "Only public market facts, source timestamps and generic monitoring judgments; never portfolio holdings, balances, credentials, or personal information",
-  "last_evaluation_utc": "2026-12-14T17:30:25Z",
-  "last_check_prepared_utc": "2026-12-14T17:30:25Z",
-  "last_check_kind": "2026-12-14_INTRADAY_EXTERNAL_RISK_REVERSAL_DATA_LIMIT",
+  "last_evaluation_utc": "2026-12-14T18:30:39Z",
+  "last_check_prepared_utc": "2026-12-14T18:30:39Z",
+  "last_check_kind": "2026-12-14_INTRADAY_EXTERNAL_VOO_BAND_BREAK_DATA_LIMIT",
   "last_check_condition_ids": [
-    "QQQ:sample_recovery_lost:640.62",
-    "QQQM:sample_recovery_lost:264.05",
-    "VOO:approach:645",
-    "US:morning_reversal"
+    "VOO:below:third",
+    "VOO:sample_break:645.12",
+    "VOO:stale_high252_context:-10"
   ],
-  "last_notification_decision": "report_material_risk_reversal",
-  "last_price_source": "External StockAnalysis Dec14 timestamped quotes; Dec11 daily close; Dec4 peak context",
+  "last_notification_decision": "report_material_voo_band_break",
+  "last_price_source": "StockAnalysis Dec14 regular quotes, Dec11 daily rows, Dec4 peak context",
   "last_external_end_of_day": {
     "session": "2026-12-11",
     "mode": "external_provider_daily_rows_and_close_quotes",
@@ -8583,12 +8047,12 @@
     "limitations": "Dividend histories and raw/adjusted equality checked; full guard unverified"
   },
   "last_data_quality_observation": {
-    "checked_at_utc": "2026-12-14T17:30:25Z",
-    "nominal_slot_et": "2026-12-14T12:30:00-05:00",
+    "checked_at_utc": "2026-12-14T18:30:39Z",
+    "nominal_slot_et": "2026-12-14T13:30:00-05:00",
     "generated_utc": "2026-12-04T21:34:57.394327+00:00",
     "mode": "end_of_day",
     "market_session": "2026-12-04",
-    "age_minutes": 14155.4601,
+    "age_minutes": 14215.693433333334,
     "collector_snapshot_sha": "5a414ef4739aa48b85c730871d4dbb3aeadcd6c4",
     "github_valid_for_current_session": false,
     "reference_file_session": "2026-12-04",
@@ -8597,7 +8061,7 @@
     "external_previous_close_session": "2026-12-11",
     "external_previous_close_matches_saved_provider_eod": true,
     "corporate_action_guard": "Dec11 raw and adjusted closes agree; full guard and today preopen reference unverified",
-    "workflow_jobs": "Latest five scheduled runs rechecked; three Saturday Dec12, two Dec11 premarket; latest 48968490889 collect success, save/configure/upload/deploy skipped, root cause unverified.",
+    "workflow_jobs": "Rechecked previously identified run 48968490889: collect success, save/configure/upload/deploy skipped. Latest run listing not verified in this run; schedule issue previously documented, root cause unverified.",
     "workflow_url": "https://github.com/ljh091717-cloud/market-etf-monitor/actions/runs/48968490889",
     "source_url": "https://github.com/ljh091717-cloud/market-etf-monitor/blob/main/market_monitor_starter/docs/data/latest.json",
     "daily_indicators_verified": false,
@@ -8605,45 +8069,43 @@
     "current_week_provisional_verified": false,
     "provider_exchange_certified": false,
     "quote_age_minutes_by_symbol": {
-      "QQQ": 0.4166666666666667,
-      "QQQM": 24.416666666666668,
-      "VOO": 6.416666666666667
+      "QQQ": 3.65,
+      "QQQM": 12.65,
+      "VOO": 22.65
     },
     "relative_volume": "not verified",
     "direct_market_breadth": "not verified",
-    "run_context_timestamp": "2026-12-14T17:30:25Z"
+    "run_context_timestamp": "2026-12-14T18:30:39Z"
   },
-  "last_check_report_decision": "report_material_risk_reversal",
-  "last_assessment_nominal_et": "2026-12-14T12:30:00-05:00",
-  "last_assessment_prepared_utc": "2026-12-14T17:30:25Z",
-  "last_assessment_kind": "2026-12-14_INTRADAY_EXTERNAL_RISK_REVERSAL_DATA_LIMIT",
+  "last_check_report_decision": "report_material_voo_band_break",
+  "last_assessment_nominal_et": "2026-12-14T13:30:00-05:00",
+  "last_assessment_prepared_utc": "2026-12-14T18:30:39Z",
+  "last_assessment_kind": "2026-12-14_INTRADAY_EXTERNAL_VOO_BAND_BREAK_DATA_LIMIT",
   "last_assessment_condition_ids": [
-    "QQQ:sample_recovery_lost:640.62",
-    "QQQM:sample_recovery_lost:264.05",
-    "VOO:approach:645",
-    "US:morning_reversal"
+    "VOO:below:third",
+    "VOO:sample_break:645.12",
+    "VOO:stale_high252_context:-10"
   ],
-  "last_check_report_decision_reason": "External Dec14 regular-session quote samples show morning gains reversed to losses; all three new intraday lows vs 11:30, QQQ 640.62 and QQQM 264.05 lost, VOO 645.20 near third-band lower edge 645 (not breached), prior-session lows intact. No new -2/-3/-5% threshold in observed samples; stale high252 reference cannot confirm new drawdown trigger. RSP and SOX negative, VIX higher, 10y nominal lower; FGScore secondary 27 vs 28, CNN original unverified. Plan conditional review only subject to budget/risk and verification; stabilization defer, morning recovery evidence weakened. Collector Dec4 stale; last run Saturday Dec12 collect success but storage/deploy skipped.",
-  "last_check_attempt_utc": "2026-12-14T17:30:25Z",
-  "last_check_nominal_et": "2026-12-14T12:30:00-05:00",
+  "last_check_report_decision_reason": "VOO external quote 644.41 and day low 642.70 breach confirmed configured third band lower edge 645 and Dec11 low 645.12 intraday, not daily close. Approx -10.02% vs stale Dec4 252 close high, not confirmed fresh drawdown signal. QQQ 637.22 and QQQM 262.07 remain below recovery levels but observed lows 634.33/261.23 above Dec10-11 lows. VIX rises, SOX negative (older sample), RSP negative, nominal yield eases. FGScore secondary 25 vs 27, official CNN unverified; no <25 at latest secondary observation. Plan conditional review only with verified prices and budget/risk, stabilization defer; prior VOO low breach invalidates prior stabilization premise. No new confirmed daily drop. Collector unchanged Dec4.",
+  "last_check_attempt_utc": "2026-12-14T18:30:39Z",
+  "last_check_nominal_et": "2026-12-14T13:30:00-05:00",
   "last_check_data_status": "external_intraday_only",
-  "last_evaluation_prepared_utc": "2026-12-14T17:30:25Z",
-  "last_evaluation_kind": "2026-12-14_INTRADAY_EXTERNAL_RISK_REVERSAL_DATA_LIMIT",
+  "last_evaluation_prepared_utc": "2026-12-14T18:30:39Z",
+  "last_evaluation_kind": "2026-12-14_INTRADAY_EXTERNAL_VOO_BAND_BREAK_DATA_LIMIT",
   "last_evaluation_condition_ids": [
-    "QQQ:sample_recovery_lost:640.62",
-    "QQQM:sample_recovery_lost:264.05",
-    "VOO:approach:645",
-    "US:morning_reversal"
+    "VOO:below:third",
+    "VOO:sample_break:645.12",
+    "VOO:stale_high252_context:-10"
   ],
-  "last_check_completed_utc": "2026-12-14T17:30:25Z",
+  "last_check_completed_utc": "2026-12-14T18:30:39Z",
   "last_assessment_snapshot_generated_utc": null,
   "last_stale_snapshot_observed": {
-    "checked_at_utc": "2026-12-14T17:30:25Z",
-    "nominal_slot_et": "2026-12-14T12:30:00-05:00",
+    "checked_at_utc": "2026-12-14T18:30:39Z",
+    "nominal_slot_et": "2026-12-14T13:30:00-05:00",
     "generated_utc": "2026-12-04T21:34:57.394327+00:00",
     "mode": "end_of_day",
     "market_session": "2026-12-04",
-    "age_minutes": 14155.4601,
+    "age_minutes": 14215.693433333334,
     "collector_snapshot_sha": "5a414ef4739aa48b85c730871d4dbb3aeadcd6c4",
     "github_valid_for_current_session": false,
     "reference_file_session": "2026-12-04",
@@ -8652,7 +8114,7 @@
     "external_previous_close_session": "2026-12-11",
     "external_previous_close_matches_saved_provider_eod": true,
     "corporate_action_guard": "Dec11 raw and adjusted closes agree; full guard and today preopen reference unverified",
-    "workflow_jobs": "Latest five scheduled runs rechecked; three Saturday Dec12, two Dec11 premarket; latest 48968490889 collect success, save/configure/upload/deploy skipped, root cause unverified.",
+    "workflow_jobs": "Rechecked previously identified run 48968490889: collect success, save/configure/upload/deploy skipped. Latest run listing not verified in this run; schedule issue previously documented, root cause unverified.",
     "workflow_url": "https://github.com/ljh091717-cloud/market-etf-monitor/actions/runs/48968490889",
     "source_url": "https://github.com/ljh091717-cloud/market-etf-monitor/blob/main/market_monitor_starter/docs/data/latest.json",
     "daily_indicators_verified": false,
@@ -8660,13 +8122,13 @@
     "current_week_provisional_verified": false,
     "provider_exchange_certified": false,
     "quote_age_minutes_by_symbol": {
-      "QQQ": 0.4166666666666667,
-      "QQQM": 24.416666666666668,
-      "VOO": 6.416666666666667
+      "QQQ": 3.65,
+      "QQQM": 12.65,
+      "VOO": 22.65
     },
     "relative_volume": "not verified",
     "direct_market_breadth": "not verified",
-    "run_context_timestamp": "2026-12-14T17:30:25Z"
+    "run_context_timestamp": "2026-12-14T18:30:39Z"
   },
   "last_end_of_day_data_quality": {
     "checked_at_utc": "2026-12-11T22:28:55.162Z",
@@ -8723,23 +8185,82 @@
     }
   },
   "last_data_update_verified_at_this_check": false,
-  "last_check_report_prepared_utc": "2026-12-14T17:30:25Z",
-  "last_check_report_kind": "2026-12-14_INTRADAY_EXTERNAL_RISK_REVERSAL_DATA_LIMIT",
+  "last_check_report_prepared_utc": "2026-12-14T18:30:39Z",
+  "last_check_report_kind": "2026-12-14_INTRADAY_EXTERNAL_VOO_BAND_BREAK_DATA_LIMIT",
   "last_check_report_condition_ids": [
-    "QQQ:sample_recovery_lost:640.62",
-    "QQQM:sample_recovery_lost:264.05",
-    "VOO:approach:645",
-    "US:morning_reversal"
+    "VOO:below:third",
+    "VOO:sample_break:645.12",
+    "VOO:stale_high252_context:-10"
   ],
-  "last_check_summary": "External Dec14 regular-session quote samples show morning gains reversed to losses; all three new intraday lows vs 11:30, QQQ 640.62 and QQQM 264.05 lost, VOO 645.20 near third-band lower edge 645 (not breached), prior-session lows intact. No new -2/-3/-5% threshold in observed samples; stale high252 reference cannot confirm new drawdown trigger. RSP and SOX negative, VIX higher, 10y nominal lower; FGScore secondary 27 vs 28, CNN original unverified. Plan conditional review only subject to budget/risk and verification; stabilization defer, morning recovery evidence weakened. Collector Dec4 stale; last run Saturday Dec12 collect success but storage/deploy skipped.",
-  "last_checked_at_utc": "2026-12-14T17:30:25Z",
-  "last_check_slot_et": "2026-12-14T12:30:00-05:00",
-  "notification_decision": "report_material_risk_reversal",
+  "last_check_summary": "VOO external quote 644.41 and day low 642.70 breach confirmed configured third band lower edge 645 and Dec11 low 645.12 intraday, not daily close. Approx -10.02% vs stale Dec4 252 close high, not confirmed fresh drawdown signal. QQQ 637.22 and QQQM 262.07 remain below recovery levels but observed lows 634.33/261.23 above Dec10-11 lows. VIX rises, SOX negative (older sample), RSP negative, nominal yield eases. FGScore secondary 25 vs 27, official CNN unverified; no <25 at latest secondary observation. Plan conditional review only with verified prices and budget/risk, stabilization defer; prior VOO low breach invalidates prior stabilization premise. No new confirmed daily drop. Collector unchanged Dec4.",
+  "last_checked_at_utc": "2026-12-14T18:30:39Z",
+  "last_check_slot_et": "2026-12-14T13:30:00-05:00",
+  "notification_decision": "report_material_voo_band_break",
   "last_daily_reference_session_date": "2026-12-11",
-  "last_inspection_utc": "2026-12-14T17:30:25Z",
-  "last_inspection_kind": "2026-12-14_INTRADAY_EXTERNAL_RISK_REVERSAL_DATA_LIMIT",
+  "last_inspection_utc": "2026-12-14T18:30:39Z",
+  "last_inspection_kind": "2026-12-14_INTRADAY_EXTERNAL_VOO_BAND_BREAK_DATA_LIMIT",
   "last_inspection_data_status": "external_intraday_only",
   "last_external_intraday": {
+    "observed_market_date": "2026-12-14",
+    "quote_provider": "StockAnalysis",
+    "quote_type": "external regular-session quote samples, not completed 5m bars",
+    "quotes": {
+      "QQQ": {
+        "price": 637.22,
+        "previous_close": 640.57,
+        "at_et": "2026-12-14T13:27:00-05:00",
+        "age_minutes": 3.65,
+        "pct": -0.5229717283044777,
+        "approx_drawdown_pct": -16.117733916887055,
+        "day_low": 634.33,
+        "day_high": 650.16,
+        "day_low_daily_pct": -0.974132413319384,
+        "day_low_drawdown_pct": -16.498167282098752,
+        "volume": 22802870,
+        "source_url": "https://stockanalysis.com/etf/qqq/history/"
+      },
+      "QQQM": {
+        "price": 262.07,
+        "previous_close": 263.72,
+        "at_et": "2026-12-14T13:18:00-05:00",
+        "age_minutes": 12.65,
+        "pct": -0.62566358258761,
+        "approx_drawdown_pct": -16.20731812983729,
+        "day_low": 261.23,
+        "day_high": 267.69,
+        "day_low_daily_pct": -0.9441832246321891,
+        "day_low_drawdown_pct": -16.475894665766365,
+        "volume": 1981770,
+        "source_url": "https://stockanalysis.com/etf/qqqm/"
+      },
+      "VOO": {
+        "price": 644.41,
+        "previous_close": 648.43,
+        "at_et": "2026-12-14T13:08:00-05:00",
+        "age_minutes": 22.65,
+        "pct": -0.6199589778387748,
+        "approx_drawdown_pct": -10.02373792005452,
+        "day_low": 642.7,
+        "day_high": 654.1,
+        "day_low_daily_pct": -0.8836728713970565,
+        "day_low_drawdown_pct": -10.26249803885575,
+        "volume": 4022528,
+        "source_url": "https://stockanalysis.com/etf/voo/"
+      }
+    },
+    "quotes_not_same_instant": true,
+    "validated_as_same_day": true,
+    "confirmed_github_data": false,
+    "external_reference_session": "2026-12-11",
+    "high252_reference_session": "2026-12-04",
+    "intraday_touched_conditions": [
+      "VOO:below:third",
+      "VOO:sample_break:645.12",
+      "VOO:stale_high252_context:-10"
+    ],
+    "note": "External previous day raw/adjusted close reconfirmed; VOO band and Dec11 low crossed intraday; old high reference context only, full corporate action guard unverified."
+  },
+  "last_external_intraday_previous": {
     "observed_market_date": "2026-12-14",
     "quote_provider": "StockAnalysis",
     "quote_type": "external regular-session quote samples, not completed 5m bars",
@@ -8795,74 +8316,17 @@
     "intraday_touched_conditions": [],
     "note": "Latest available timestamped samples, not synchronized; prior day raw/adjusted close matches saved values; no verified fixed reference or corporate action guard, no new confirmed daily or drawdown trigger."
   },
-  "last_external_intraday_previous": {
-    "observed_market_date": "2026-12-14",
-    "quote_provider": "StockAnalysis",
-    "quote_type": "external regular-session quote samples, not completed 5m bars",
-    "quotes": {
-      "QQQ": {
-        "price": 644.57,
-        "previous_close": 640.57,
-        "at_et": "2026-12-14T11:30:00-05:00",
-        "age_minutes": 3.966666666666667,
-        "pct": 0.624443854691914,
-        "approx_drawdown_pct": -15.150195773528585,
-        "day_low": 641.01,
-        "day_high": 650.16,
-        "day_low_daily_pct": 0.06868882401609433,
-        "day_low_drawdown_pct": -15.618826493304939,
-        "volume": 12847405,
-        "source_url": "https://stockanalysis.com/etf/qqq/"
-      },
-      "QQQM": {
-        "price": 265.55,
-        "previous_close": 263.72,
-        "at_et": "2026-12-14T11:28:00-05:00",
-        "age_minutes": 5.966666666666667,
-        "pct": 0.6939177915971317,
-        "approx_drawdown_pct": -15.094643909559624,
-        "day_low": 263.94,
-        "day_high": 267.69,
-        "day_low_daily_pct": 0.08342181101166357,
-        "day_low_drawdown_pct": -15.609415603423715,
-        "volume": 1212537,
-        "source_url": "https://stockanalysis.com/etf/qqqm/"
-      },
-      "VOO": {
-        "price": 651.32,
-        "previous_close": 648.43,
-        "at_et": "2026-12-14T11:22:00-05:00",
-        "age_minutes": 11.966666666666667,
-        "pct": 0.44569190197865094,
-        "approx_drawdown_pct": -9.05892363881675,
-        "day_low": 649.61,
-        "day_high": 654.1,
-        "day_low_daily_pct": 0.18197800842034706,
-        "day_low_drawdown_pct": -9.297683757617992,
-        "volume": 2355661,
-        "source_url": "https://stockanalysis.com/etf/voo/"
-      }
-    },
-    "quotes_not_same_instant": true,
-    "validated_as_same_day": true,
-    "confirmed_github_data": false,
-    "external_reference_session": "2026-12-11",
-    "high252_reference_session": "2026-12-04",
-    "intraday_touched_conditions": [],
-    "note": "External same-day non-synchronous quote samples; previous close matches stored Dec11 EOD; preopen reference and full corporate-action guard unverified; stale peak context only; no new daily drop."
-  },
-  "next_check_condition": "Dec14 13:30 ET: QQQ 635.13/631.66, reclaim 640.62/645.28; QQQM 262.93/260.11/259.90, reclaim 264.05/265.76; VOO 645.20/645.12/645/644.58 (stale high reference), reclaim 652.76/655. Previous-session low break invalidates stabilization hypothesis; Dec14 daily close, Dec18 weekly close. Oracle after close, Dec15 PPI, Dec16 retail sales/industrial production. Revalidate collector.",
+  "next_check_condition": "Dec14 14:30 ET: VOO 642.70 hold or lower; reclaim 645 then 645.12/652.76/655; QQQ 634.33/631.66, reclaim 640.62/645.28; QQQM 261.23/260.11/259.90, reclaim 264.05/265.76. Dec14 daily close and Dec18 weekly close. Existing calendar: Oracle after close, Dec15 PPI, Dec16 retail sales/industrial production, Micron Dec17. Revalidate collector.",
   "delivery_status": "unverified",
-  "last_assessment_report_decision": "report_material_risk_reversal",
+  "last_assessment_report_decision": "report_material_voo_band_break",
   "last_external_review_session": "2026-12-14",
   "last_external_active_conditions": [
-    "QQQ:high252:-10",
     "QQQM:below:first",
     "QQQM:below:second",
     "QQQM:below:third",
     "VOO:below:first",
     "VOO:below:second",
-    "VOO:band:third"
+    "VOO:below:third"
   ],
   "pending_early_close_review": {
     "session": "2026-11-27",
@@ -8935,7 +8399,7 @@
   },
   "last_external_reference_reconciliation": {
     "session": "2026-12-11",
-    "checked_at_utc": "2026-12-14T15:26:53Z",
+    "checked_at_utc": "2026-12-14T18:30:39Z",
     "daily_close_by_symbol": {
       "QQQ": 640.57,
       "QQQM": 263.72,
