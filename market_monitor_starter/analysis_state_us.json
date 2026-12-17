@@ -5,9 +5,9 @@
   "last_reference_session": "2026-12-16",
   "last_config_revision": "2026-10-19.1",
   "last_price_by_symbol": {
-    "QQQ": 666.41,
-    "QQQM": 274.4,
-    "VOO": 660.35
+    "QQQ": 667.39,
+    "QQQM": 274.84,
+    "VOO": 660.95
   },
   "last_active_conditions": [
     "QQQ:high252:-10",
@@ -17,14 +17,16 @@
     "VOO:below:first",
     "VOO:below:second"
   ],
-  "current_judgment": "No new market condition vs prior valid collector or external samples. QQQ approaches but remains below provisional 50w EMA; QQQM conditional review for both strategies, VOO observe above third band. Data limitation: latest collector snapshot now stale, external prices supplement. No chase, no sizing or orders.",
-  "next_conditions": "Dec17 17:30 ET / Dec18 07:30 KST EOD: verify same-date provider daily closes for all three, QQQ 50w EMA approximately 666.88 (provisional) and 650.19, QQQM 280/267.77/261.23, VOO 655/647.77/645, nominal yield 5%, Micron earnings call 16:30 ET; next weekly review Dec18 EOD. No new bands.",
-  "last_report_prepared_utc": "2026-12-17T20:32:57Z",
-  "last_report_kind": "2026-12-17_INTRADAY_DATA_LIMITATION",
+  "current_judgment": "External same-session provider daily close confirms QQQ marginally above estimated 50w EMA (not completed weekly close); QQQM conditional review, VOO observe above third band. Yield touched 5.008%, Micron declined after-hours despite reported results. No new decline trigger; no chase or sizing/orders. Collector EOD missing; no new valid collector snapshot.",
+  "next_conditions": "Dec18 10:30 ET: QQQ provisional 50w EMA ~666.92 / 650.19 low, QQQM 280 / 267.77, VOO 655 / 647.77 / 645; review yield 5% and Micron next regular session reaction. Dec18 17:30 ET weekly and daily close review together. No new confirmed bands.",
+  "last_report_prepared_utc": "2026-12-17T22:25:44Z",
+  "last_report_kind": "2026-12-17_EOD_EXTERNAL_RECOVERY_RISK_DATA_LIMITATION",
   "last_report_condition_ids": [
-    "DATA:collector_stale_after_recovery"
+    "QQQ:daily_close_above_provisional_ema50",
+    "RISK:10y_intraday_5pct",
+    "DATA:eod_collector_missing_external_close"
   ],
-  "last_end_of_day_review_session": "2026-12-16",
+  "last_end_of_day_review_session": "2026-12-17",
   "rearm_status": "not_implemented_no_continuous_detector",
   "notification_delivery_status": "unverified",
   "low_frequency_cache": {
@@ -9415,64 +9417,173 @@
       },
       "same_elapsed_volume": "unverified",
       "refresh": "next supported observation or new official release"
+    },
+    "CNN_DEC17_EOD_SECONDARY": {
+      "value": 32,
+      "stage": "fear",
+      "source": "https://fgscore.com/en/markets/sp500",
+      "observed_at": "2026-12-17T16:04:00-05:00",
+      "checked_at_utc": "2026-12-17T22:25:44Z",
+      "previous_sample": 32,
+      "week_ago": 24,
+      "official_cnn_verified": false,
+      "prior_session_and_five_session_comparison": "unverified; UTC dates; component timestamp not original publication time",
+      "refresh_condition": "new verified publication"
+    },
+    "US_DEC17_EOD_RISK": {
+      "checked_at_utc": "2026-12-17T22:25:44Z",
+      "observed_date": "2026-12-17",
+      "vix": {
+        "value": 20.39,
+        "prev": 23.77,
+        "at_et": "16:14:46",
+        "source": "https://www.investing.com/indices/volatility-s-p-500"
+      },
+      "sox": {
+        "pct": 8.7,
+        "source": "https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/"
+      },
+      "rsp": {
+        "pct": 1.73,
+        "source": "https://stockanalysis.com/etf/rsp/history/"
+      },
+      "nominal10y": {
+        "value": 4.994,
+        "high": 5.008,
+        "at_et": "16:59:57",
+        "source": "https://www.investing.com/rates-bonds/u.s.-10-year-bond-yield"
+      },
+      "fred_nominal": {
+        "value": 4.9,
+        "date": "2026-12-16",
+        "source": "https://fred.stlouisfed.org/series/DGS10"
+      },
+      "real10y": {
+        "value": 2.81,
+        "date": "2026-12-16",
+        "source": "https://fred.stlouisfed.org/series/DFII10"
+      },
+      "vxn": {
+        "value": 30.5,
+        "date": "2026-12-16",
+        "source": "https://fred.stlouisfed.org/series/VXNCLS"
+      },
+      "breadth": {
+        "above50": 35.2,
+        "above200": 46.9,
+        "up": 415,
+        "down": 87,
+        "source": "https://www.insiderfinance.io/stock-market-today"
+      },
+      "refresh_condition": "next session or new official daily data"
+    },
+    "MICRON_DEC17_EARNINGS": {
+      "observed_date": "2026-12-17",
+      "checked_at_utc": "2026-12-17T22:25:44Z",
+      "value": {
+        "revenue_bn": 63.61,
+        "non_gaap_eps": 39.93,
+        "next_q_revenue_bn": 68,
+        "next_q_non_gaap_eps": 43.5,
+        "afterhours_direction": "down per Reuters"
+      },
+      "source": "https://www.stocktitan.net/news/MU/micron-technology-inc-reports-record-results-for-the-first-quarter-qjlfmydl3gzl.html",
+      "refresh_condition": "next regular-session response or new official disclosure"
+    },
+    "US_DEC17_NEXT_CALENDAR": {
+      "observed_date": "2026-12-17",
+      "checked_at_utc": "2026-12-17T22:25:44Z",
+      "value": {
+        "bea_ita": "2026-12-18 08:30 ET",
+        "gdp_pce": "2026-12-23 08:30 ET",
+        "next_earnings_secondary": "Carnival Dec18, Paychex Dec22"
+      },
+      "source": [
+        "https://www.bea.gov/news/schedule/full",
+        "https://www.atlas-stocks.com/calendar/earnings"
+      ],
+      "refresh_condition": "new release or calendar change"
     }
   },
   "privacy": "Only public market facts, source timestamps and generic monitoring judgments; never portfolio holdings, balances, credentials, or personal information",
-  "last_evaluation_utc": "2026-12-17T20:32:57Z",
-  "last_check_prepared_utc": "2026-12-17T19:25:28Z",
-  "last_check_kind": "intraday_data_limitation",
+  "last_evaluation_utc": "2026-12-17T22:25:44Z",
+  "last_check_prepared_utc": "2026-12-17T22:25:44Z",
+  "last_check_kind": "EOD_EXTERNAL",
   "last_check_condition_ids": [
-    "DATA:collector_stale_after_recovery"
+    "QQQ:daily_close_above_provisional_ema50",
+    "RISK:10y_intraday_5pct",
+    "DATA:eod_collector_missing_external_close"
   ],
   "last_notification_decision": "report",
-  "last_price_source": "StockAnalysis timestamped external intraday samples; not synchronized or completed bars",
+  "last_price_source": "StockAnalysis provider daily close, not exchange-certified; QQQ crosschecked Yahoo latest daily close",
   "last_external_end_of_day": {
-    "session": "2026-12-16",
-    "mode": "provider_daily_close_crosscheck",
-    "provider": "StockAnalysis",
-    "close_at_et": "2026-12-16T16:00:00-05:00",
+    "session": "2026-12-17",
+    "mode": "provider_daily_close_external",
+    "provider": "StockAnalysis; QQQ also Yahoo",
+    "close_at_et": "2026-12-17T16:00:00-05:00",
     "daily_close_by_symbol": {
-      "QQQ": 638.94,
-      "QQQM": 263.01,
-      "VOO": 639.83
+      "QQQ": 667.39,
+      "QQQM": 274.84,
+      "VOO": 660.95
     },
-    "reference_date": "2026-12-15",
-    "high252_reference_session": "2026-12-15",
-    "checked_at_utc": "2026-12-16T22:28:51Z",
+    "reference_date": "2026-12-16",
+    "high252_reference_session": "2026-12-16",
+    "checked_at_utc": "2026-12-17T22:25:44Z",
     "quotes": {
       "QQQ": {
-        "close": 638.94,
-        "prev": 626.53,
-        "low": 627.83,
-        "high": 641.92,
-        "volume": 49309907,
-        "prev_volume": 42917022,
+        "close": 667.39,
+        "prev": 638.9400024414062,
+        "high252": 759.6599731445312,
+        "change_pct": 4.45268686416338,
+        "drawdown_pct": -12.14622020462518,
+        "low": 650.19,
+        "high": 667.68,
+        "volume": 58127333,
+        "prev_volume": 49667290,
+        "volume_change_pct": 17.03342984890055,
         "source_url": "https://stockanalysis.com/etf/qqq/history/"
       },
       "QQQM": {
-        "close": 263.01,
-        "prev": 257.95,
-        "low": 258.53,
-        "high": 264.32,
-        "volume": 4177987,
-        "prev_volume": 5330218,
+        "close": 274.84,
+        "prev": 263.010009765625,
+        "high252": 312.760009765625,
+        "change_pct": 4.497923955410288,
+        "drawdown_pct": -12.124315315772428,
+        "low": 267.77,
+        "high": 274.92,
+        "volume": 4554058,
+        "prev_volume": 4202450,
+        "volume_change_pct": 8.366738450189782,
         "source_url": "https://stockanalysis.com/etf/qqqm/history/"
       },
       "VOO": {
-        "close": 639.83,
-        "prev": 633.02,
-        "low": 632.14,
-        "high": 642.12,
-        "volume": 23470691,
-        "prev_volume": 14057922,
+        "close": 660.95,
+        "prev": 639.8300170898438,
+        "high252": 716.2000122070312,
+        "change_pct": 3.3008740362349576,
+        "drawdown_pct": -7.714327180304503,
+        "low": 647.77,
+        "high": 661.13,
+        "volume": 13805646,
+        "prev_volume": 23535526,
+        "volume_change_pct": -41.34124727019061,
         "source_url": "https://stockanalysis.com/etf/voo/history/"
       }
     },
     "exchange_certified": false,
-    "github_confirmed": true,
+    "github_confirmed": false,
     "weekly_calendar_completed": false,
-    "technical": "collector daily close and provisional weekly; not independently recomputed",
-    "limitations": "No intraday continuous rearm; prior daily volumes compare full sessions; provider revisions possible"
+    "technical": {
+      "qqq_weekly_provisional_ema_estimate": {
+        "ema_20": 680.6302857142857,
+        "ema_50": 666.9196,
+        "ema_100": 619.0740792079207,
+        "ema_200": 538.4139417910447
+      },
+      "latest_rsi_unverified": true,
+      "daily_indicators_session": "2026-12-16"
+    },
+    "limitations": "QQQ earlier provider quote differed; QQQM and VOO single verified provider; corporate actions only provider intraday; no final independent confirmation; no continuous detector"
   },
   "last_data_quality_observation": {
     "checked_at_utc": "2026-12-17T20:32:57Z",
@@ -9502,17 +9613,19 @@
     "delivery_status": "unverified",
     "bar_status": "14:10 ET 5m start; collected 14:13:51 prior to completion; stale now"
   },
-  "last_check_report_decision": "report_data_limitation",
-  "last_assessment_nominal_et": "2026-12-17T14:30:00-05:00",
-  "last_assessment_prepared_utc": "2026-12-17T19:25:28Z",
-  "last_assessment_kind": "2026-12-17_INTRADAY_COLLECTOR_RECOVERY",
+  "last_check_report_decision": "report",
+  "last_assessment_nominal_et": "2026-12-17T17:30:00-05:00",
+  "last_assessment_prepared_utc": "2026-12-17T22:25:44Z",
+  "last_assessment_kind": "EOD_EXTERNAL",
   "last_assessment_condition_ids": [
-    "DATA:regular_session_collector_recovered"
+    "QQQ:daily_close_above_provisional_ema50",
+    "RISK:10y_intraday_5pct",
+    "DATA:eod_collector_missing_external_close"
   ],
   "last_check_report_decision_reason": "Previously recovered collector now exceeds both freshness thresholds; no new market signal.",
   "last_check_attempt_utc": "2026-12-17T19:25:28Z",
-  "last_check_nominal_et": "2026-12-17T14:30:00-05:00",
-  "last_check_data_status": "stale_collector_external_samples_available",
+  "last_check_nominal_et": "2026-12-17T17:30:00-05:00",
+  "last_check_data_status": "collector stale; external provider daily close available",
   "last_evaluation_prepared_utc": "2026-12-17T19:25:28Z",
   "last_evaluation_kind": "2026-12-17_INTRADAY_COLLECTOR_RECOVERY",
   "last_evaluation_condition_ids": [
@@ -9549,48 +9662,27 @@
     "bar_status": "14:10 ET 5m start; collected 14:13:51 prior to completion; stale now"
   },
   "last_end_of_day_data_quality": {
-    "checked_at_utc": "2026-12-16T22:28:51Z",
-    "nominal_slot_et": "2026-12-16T17:30:00-05:00",
-    "generated_utc": "2026-12-16T21:53:25.237554+00:00",
-    "mode": "end_of_day",
-    "market_session": "2026-12-16",
-    "age_minutes": 35.429383333333334,
-    "bar_age_minutes_by_symbol": {
-      "QQQ": null,
-      "QQQM": null,
-      "VOO": null
-    },
-    "collector_snapshot_sha": "4c3be54cd3db1935db2d0c86379d738f0b8809f8",
-    "github_valid_for_current_session": true,
-    "reference_file_session": "2026-12-16",
+    "session": "2026-12-17",
+    "collector_mode": "regular_session",
+    "generated_utc": "2026-12-17T19:13:51.779019+00:00",
+    "sha": "40160b0944f3d647a70ca388ad79fcd300ec112c",
+    "age_minutes": 191.87035,
+    "bar_age_minutes": 195.73333333333332,
+    "github_eod_valid": false,
+    "external_provider_daily_rows_verified": true,
     "reference_fixed_before_open": false,
-    "today_reference_verified": true,
-    "external_previous_close_session": "2026-12-15",
-    "external_previous_close_matches_saved_provider_eod": true,
-    "corporate_action_guard": "provider reports no dividend/split for all three; independent verification absent",
-    "workflow_jobs": "latest workflow listing not accessible; actual repository latest/reference/state data updated",
-    "source_url": "https://github.com/ljh091717-cloud/market-etf-monitor/blob/main/market_monitor_starter/docs/data/latest.json",
-    "weekly_completed": false,
-    "daily_indicators_verified": true,
-    "latest_completed_week_indicators_verified": true,
-    "current_week_provisional_verified": true,
-    "provider_exchange_certified": false,
-    "external_daily_close_rows_verified_by_symbol": {
-      "QQQ": true,
-      "QQQM": true,
-      "VOO": true
-    },
-    "external_independent_technical": false,
-    "delivery_status": "unverified"
+    "workflow_latest_list": "inaccessible"
   },
-  "last_data_update_verified_at_this_check": true,
-  "last_check_report_prepared_utc": "2026-12-17T19:25:28Z",
-  "last_check_report_kind": "2026-12-17_INTRADAY_COLLECTOR_RECOVERY",
+  "last_data_update_verified_at_this_check": false,
+  "last_check_report_prepared_utc": "2026-12-17T22:25:44Z",
+  "last_check_report_kind": "EOD_EXTERNAL",
   "last_check_report_condition_ids": [
-    "DATA:regular_session_collector_recovered"
+    "QQQ:daily_close_above_provisional_ema50",
+    "RISK:10y_intraday_5pct",
+    "DATA:eod_collector_missing_external_close"
   ],
-  "last_check_summary": "US intraday collector recovered; no new market drop or buy condition vs previous same-day external samples or collector previous.json. QQQM preplanned/stabilization conditional review, VOO observe (above third band and below second); no chase. QQQ remains below provisional 50w EMA. Price recovery on samples only, breadth slightly weaker, VIX lower, nominal yield near 5%. Reference established late at 13:35 ET; do not treat reconciliation as a new crossing. No sizing or orders.",
-  "last_checked_at_utc": "2026-12-17T20:32:57Z",
+  "last_check_summary": "External same-session provider daily close confirms QQQ marginally above estimated 50w EMA (not completed weekly close); QQQM conditional review, VOO observe above third band. Yield touched 5.008%, Micron declined after-hours despite reported results. No new decline trigger; no chase or sizing/orders. Collector EOD missing; no new valid collector snapshot.",
+  "last_checked_at_utc": "2026-12-17T22:25:44Z",
   "last_check_slot_et": "2026-12-17T15:30:00-05:00",
   "notification_decision": "report",
   "last_daily_reference_session_date": "2026-12-16",
@@ -9717,7 +9809,7 @@
     },
     "provisional_rsi14": null
   },
-  "next_check_condition": "Dec17 15:30 ET / Dec18 05:30 KST: QQQ provisional 50w EMA 666.79 and low 650.19; QQQM 280 / 267.77 / 261.23; VOO 655 / 647.77 / 645 / 640.93; nominal 10y 5%. Dec17 17:30 ET EOD, Dec18 17:30 ET weekly review. Micron call Dec17 16:30 ET. No new bands.",
+  "next_check_condition": "Dec18 10:30 ET: QQQ provisional 50w EMA ~666.92 / 650.19 low, QQQM 280 / 267.77, VOO 655 / 647.77 / 645; review yield 5% and Micron next regular session reaction. Dec18 17:30 ET weekly and daily close review together. No new confirmed bands.",
   "delivery_status": "unverified",
   "last_assessment_report_decision": "report",
   "last_external_review_session": "2026-12-17",
