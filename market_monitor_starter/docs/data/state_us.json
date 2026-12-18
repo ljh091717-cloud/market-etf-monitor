@@ -1,11 +1,11 @@
 {
-  "last_check_utc": "2026-12-17T22:59:20.172992+00:00",
-  "reference_date": "2026-12-17",
+  "last_check_utc": "2026-12-18T18:18:21.243446+00:00",
+  "reference_date": "2026-12-18",
   "config_revision": "2026-10-19.1",
   "last_prices": {
-    "QQQ": 667.3900146484375,
-    "QQQM": 274.8399963378906,
-    "VOO": 660.9500122070312
+    "QQQ": 675.318,
+    "QQQM": 278.1279,
+    "VOO": 669.5
   },
   "active_conditions": [
     "QQQ:high252:-10",
