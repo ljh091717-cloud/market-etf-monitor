@@ -1,30 +1,30 @@
 {
   "schema_version": 2,
   "source": "Yahoo Finance via yfinance; unofficial",
-  "mode": "end_of_day",
+  "mode": "regular_session",
   "config_revision": "2026-10-19.1",
-  "generated_utc": "2026-12-21T21:47:47.251628+00:00",
-  "generated_kst": "2026-12-22T06:47:47.251628+09:00",
-  "generated_new_york": "2026-12-21T16:47:47.251628-05:00",
-  "reference_session_date": "2026-12-21",
-  "reference_fixed_at_utc": "2026-12-21T21:47:47.251628+00:00",
+  "generated_utc": "2026-12-22T19:59:19.782015+00:00",
+  "generated_kst": "2026-12-23T04:59:19.782015+09:00",
+  "generated_new_york": "2026-12-22T14:59:19.782015-05:00",
+  "reference_session_date": "2026-12-22",
+  "reference_fixed_at_utc": "2026-12-22T19:59:19.782015+00:00",
   "reference_fixed_before_open": false,
-  "verified_regular_session": false,
+  "verified_regular_session": true,
   "market": {
-    "ny_date": "2026-12-21",
-    "is_open_at_collection": false,
-    "ny_open": "2026-12-21T09:30:00-05:00",
-    "ny_close": "2026-12-21T16:00:00-05:00",
+    "ny_date": "2026-12-22",
+    "is_open_at_collection": true,
+    "ny_open": "2026-12-22T09:30:00-05:00",
+    "ny_close": "2026-12-22T16:00:00-05:00",
     "last_session_of_week_closed": false
   },
   "symbols": {
     "QQQ": {
       "symbol": "QQQ",
       "currency": "USD",
-      "last_price": 677.989990234375,
-      "last_5m_bar_start_utc": null,
-      "last_5m_bar_start_ny": null,
-      "data_age_minutes": null,
+      "last_price": 667.175,
+      "last_5m_bar_start_utc": "2026-12-22T19:55:00+00:00",
+      "last_5m_bar_start_ny": "2026-12-22T14:55:00-05:00",
+      "data_age_minutes": 4.33,
       "regular_session_only": true,
       "weekly_indicators": {
         "last_completed_week": {
@@ -37,49 +37,37 @@
           "sample_weeks": 1450
         },
         "current_week_provisional": {
-          "ema_20": 681.2845,
-          "ema_50": 667.7497,
-          "ema_100": 620.4447,
-          "ema_200": 539.9063,
-          "rsi_14": 49.217,
-          "sample_weeks": 1451
+          "ema_20": 680.2545,
+          "ema_50": 667.3256,
+          "ema_100": 620.2306,
+          "ema_200": 539.7987,
+          "rsi_14": 47.349,
+          "sample_weeks": 1451,
+          "week_in_progress": 52
         },
         "provisional_price_to_ema_gap_pct": {
-          "ema_20_gap_pct": -0.48357327454608967,
-          "ema_50_gap_pct": 1.5335522029249926,
-          "ema_100_gap_pct": 9.274845966832345,
-          "ema_200_gap_pct": 25.57549156851384
-        },
-        "week_closed_in_this_snapshot": false
+          "ema_20_gap_pct": -1.923,
+          "ema_50_gap_pct": -0.023,
+          "ema_100_gap_pct": 7.569,
+          "ema_200_gap_pct": 23.597
+        }
       },
       "price_source_url": "https://finance.yahoo.com/quote/QQQ/history/",
       "daily_reference": {
-        "as_of_session": "2026-12-18",
-        "last_close": 677.9000244140625,
-        "sma_50": 678.1330004882813,
-        "sma_200": 686.3508148193359,
-        "atr_14": 17.781737395805507,
-        "highest_close_252": 759.6599731445312,
-        "highest_close_252_date": "2026-10-06",
-        "adjustment": "Adj Close factor applied to OHLC, normalized to last completed raw Close",
-        "source": "Yahoo Finance via yfinance; daily observations may be revised"
-      },
-      "price_status": "post-close provider daily bar; not exchange-certified and may be revised",
-      "close_session_date": "2026-12-21",
-      "daily_close_indicators": {
         "as_of_session": "2026-12-21",
         "last_close": 677.989990234375,
-        "sma_50": 676.6673999023437,
-        "sma_200": 686.752192993164,
-        "atr_14": 17.131176807544847,
-        "highest_close_252": 759.6599731445312,
+        "sma_50": 675.5121899414063,
+        "sma_200": 685.5616906738281,
+        "atr_14": 17.102135662816373,
+        "highest_close_252": 758.3365478515625,
         "highest_close_252_date": "2026-10-06",
         "adjustment": "Adj Close factor applied to OHLC, normalized to last completed raw Close",
         "source": "Yahoo Finance via yfinance; daily observations may be revised"
       },
+      "price_status": "regular-session 5m bar Close, may be delayed or still forming",
       "event_evaluation": {
-        "previous_close_change_pct": 0.013271251965263353,
-        "high252_drawdown_pct": -10.75086035823266,
+        "previous_close_change_pct": -1.5951548533388205,
+        "high252_drawdown_pct": -12.021252056205345,
         "mechanical_action_guard": false,
         "corporate_actions": {
           "complete": true,
@@ -102,10 +90,10 @@
     "QQQM": {
       "symbol": "QQQM",
       "currency": "USD",
-      "last_price": 279.2099914550781,
-      "last_5m_bar_start_utc": null,
-      "last_5m_bar_start_ny": null,
-      "data_age_minutes": null,
+      "last_price": 274.71,
+      "last_5m_bar_start_utc": "2026-12-22T19:55:00+00:00",
+      "last_5m_bar_start_ny": "2026-12-22T14:55:00-05:00",
+      "data_age_minutes": 4.33,
       "regular_session_only": true,
       "weekly_indicators": {
         "last_completed_week": {
@@ -118,20 +106,20 @@
           "sample_weeks": 323
         },
         "current_week_provisional": {
-          "ema_20": 280.5641,
-          "ema_50": 274.9607,
-          "ema_100": 255.5421,
-          "ema_200": 222.8022,
-          "rsi_14": 49.216,
-          "sample_weeks": 324
+          "ema_20": 280.1355,
+          "ema_50": 274.7842,
+          "ema_100": 255.453,
+          "ema_200": 222.7574,
+          "rsi_14": 47.309,
+          "sample_weeks": 324,
+          "week_in_progress": 52
         },
         "provisional_price_to_ema_gap_pct": {
-          "ema_20_gap_pct": -0.482637851714407,
-          "ema_50_gap_pct": 1.5454177470009878,
-          "ema_100_gap_pct": 9.26183648607337,
-          "ema_200_gap_pct": 25.31743019372257
-        },
-        "week_closed_in_this_snapshot": false
+          "ema_20_gap_pct": -1.937,
+          "ema_50_gap_pct": -0.027,
+          "ema_100_gap_pct": 7.538,
+          "ema_200_gap_pct": 23.322
+        }
       },
       "buy_watch": {
         "price_band_status": {
@@ -159,32 +147,20 @@
       },
       "price_source_url": "https://finance.yahoo.com/quote/QQQM/history/",
       "daily_reference": {
-        "as_of_session": "2026-12-18",
-        "last_close": 279.04998779296875,
-        "sma_50": 279.2498013305664,
-        "sma_200": 282.59533233642577,
-        "atr_14": 7.285045574141823,
-        "highest_close_252": 312.760009765625,
-        "highest_close_252_date": "2026-10-06",
-        "adjustment": "Adj Close factor applied to OHLC, normalized to last completed raw Close",
-        "source": "Yahoo Finance via yfinance; daily observations may be revised"
-      },
-      "price_status": "post-close provider daily bar; not exchange-certified and may be revised",
-      "close_session_date": "2026-12-21",
-      "daily_close_indicators": {
         "as_of_session": "2026-12-21",
         "last_close": 279.2099914550781,
-        "sma_50": 278.64620086669925,
-        "sma_200": 282.7609462738037,
-        "atr_14": 7.018613224258925,
-        "highest_close_252": 312.760009765625,
+        "sma_50": 278.1647619628906,
+        "sma_200": 282.26486907958986,
+        "atr_14": 7.006688305120766,
+        "highest_close_252": 312.2085876464844,
         "highest_close_252_date": "2026-10-06",
         "adjustment": "Adj Close factor applied to OHLC, normalized to last completed raw Close",
         "source": "Yahoo Finance via yfinance; daily observations may be revised"
       },
+      "price_status": "regular-session 5m bar Close, may be delayed or still forming",
       "event_evaluation": {
-        "previous_close_change_pct": 0.057338709589216386,
-        "high252_drawdown_pct": -10.727080593100268,
+        "previous_close_change_pct": -1.611687114643301,
+        "high252_drawdown_pct": -12.01074830425365,
         "mechanical_action_guard": false,
         "corporate_actions": {
           "complete": true,
@@ -206,10 +182,10 @@
     "VOO": {
       "symbol": "VOO",
       "currency": "USD",
-      "last_price": 672.5,
-      "last_5m_bar_start_utc": null,
-      "last_5m_bar_start_ny": null,
-      "data_age_minutes": null,
+      "last_price": 668.72,
+      "last_5m_bar_start_utc": "2026-12-22T19:55:00+00:00",
+      "last_5m_bar_start_ny": "2026-12-22T14:55:00-05:00",
+      "data_age_minutes": 4.33,
       "regular_session_only": true,
       "weekly_indicators": {
         "last_completed_week": {
@@ -222,25 +198,25 @@
           "sample_weeks": 850
         },
         "current_week_provisional": {
-          "ema_20": 679.1892,
-          "ema_50": 665.0753,
-          "ema_100": 625.8983,
-          "ema_200": 558.6195,
-          "rsi_14": 48.32,
-          "sample_weeks": 851
+          "ema_20": 678.8292,
+          "ema_50": 664.927,
+          "ema_100": 625.8234,
+          "ema_200": 558.5819,
+          "rsi_14": 47.317,
+          "sample_weeks": 851,
+          "week_in_progress": 52
         },
         "provisional_price_to_ema_gap_pct": {
-          "ema_20_gap_pct": -0.9848802071646623,
-          "ema_50_gap_pct": 1.116369830604147,
-          "ema_100_gap_pct": 7.44557063024458,
-          "ema_200_gap_pct": 20.386058846853714
-        },
-        "week_closed_in_this_snapshot": false
+          "ema_20_gap_pct": -1.489,
+          "ema_50_gap_pct": 0.57,
+          "ema_100_gap_pct": 6.854,
+          "ema_200_gap_pct": 19.717
+        }
       },
       "buy_watch": {
         "price_band_status": {
-          "status": "inside_second",
-          "description": "second 구간 내부"
+          "status": "below_second_above_third",
+          "description": "second 구간 아래·third 구간 위"
         },
         "bands": [
           [
@@ -263,32 +239,20 @@
       },
       "price_source_url": "https://finance.yahoo.com/quote/VOO/history/",
       "daily_reference": {
-        "as_of_session": "2026-12-18",
-        "last_close": 670.7000122070312,
-        "sma_50": 682.1271997070312,
-        "sma_200": 674.5393325805665,
-        "atr_14": 12.504073470230395,
-        "highest_close_252": 716.2000122070312,
-        "highest_close_252_date": "2026-10-06",
-        "adjustment": "Adj Close factor applied to OHLC, normalized to last completed raw Close",
-        "source": "Yahoo Finance via yfinance; daily observations may be revised"
-      },
-      "price_status": "post-close provider daily bar; not exchange-certified and may be revised",
-      "close_session_date": "2026-12-21",
-      "daily_close_indicators": {
         "as_of_session": "2026-12-21",
         "last_close": 672.5,
-        "sma_50": 681.2653991699219,
-        "sma_200": 674.8362454223633,
-        "atr_14": 11.943069966218403,
-        "highest_close_252": 716.2000122070312,
+        "sma_50": 679.23017578125,
+        "sma_200": 672.7898715209961,
+        "atr_14": 11.980111326983195,
+        "highest_close_252": 714.017333984375,
         "highest_close_252_date": "2026-10-06",
         "adjustment": "Adj Close factor applied to OHLC, normalized to last completed raw Close",
         "source": "Yahoo Finance via yfinance; daily observations may be revised"
       },
+      "price_status": "regular-session 5m bar Close, may be delayed or still forming",
       "event_evaluation": {
-        "previous_close_change_pct": 0.2683744983164038,
-        "high252_drawdown_pct": -6.101649184892633,
+        "previous_close_change_pct": -0.5620817843866144,
+        "high252_drawdown_pct": -6.344010408207568,
         "mechanical_action_guard": false,
         "corporate_actions": {
           "complete": true,
@@ -307,8 +271,8 @@
           "VOO:high252:-30": false,
           "VOO:band:first": false,
           "VOO:below:first": true,
-          "VOO:band:second": true,
-          "VOO:below:second": false,
+          "VOO:band:second": false,
+          "VOO:below:second": true,
           "VOO:band:third": false,
           "VOO:below:third": false
         }
@@ -329,7 +293,7 @@
       "QQQM:below:second",
       "QQQM:below:third",
       "VOO:below:first",
-      "VOO:band:second"
+      "VOO:below:second"
     ],
     "new_crossings": [],
     "recovered_conditions": []
