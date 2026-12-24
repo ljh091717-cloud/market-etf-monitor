@@ -17,13 +17,13 @@
     "VOO:below:first"
   ],
   "current_judgment": "No material change. QQQM still third band; VOO sampled $680.48 above second band by 0.071% (not confirmed recovery/rearm); raw daily changes positive. Plan-based conditional review QQQM; stabilization hold pending close/weekly and confirmed budget/risk limits. VOO observe. No orders.",
-  "next_conditions": "QQQM $280 hold / $274.42 and $273.14 downside; VOO $680 sample vs daily close, $670/$655 downside; QQQ old SMA200 $685.56, $666.39/$663.36 downside. Dec24 13:00 ET early close; verify all same-session provider daily closes and completed weekly indicators at 13:30 ET or 14:30 ET if needed, once only.",
-  "last_report_prepared_utc": "2026-12-24T15:32:17Z",
-  "last_report_kind": "2026-12-24_1030_EXTERNAL_INTRADAY_BAND_RECOVERY_DATA_LIMIT",
+  "next_conditions": "Dec24 14:30 ET: reconcile QQQ provider close, verify all Dec24 daily closes, current weekly EMA/RSI and daily indicators if available; one integrated close review only. Prior judgment unchanged until verification.",
+  "last_report_prepared_utc": "2026-12-24T18:25:35Z",
+  "last_report_kind": "early_close_pending_reconciliation_data_limit",
   "last_report_condition_ids": [
-    "QQQM_SAMPLE_REENTERS_THIRD_BAND",
-    "DATA_LIMIT_COLLECTOR_STALE",
-    "DATA_LIMIT_REFERENCE_WRONG_SESSION"
+    "DATA_LIMIT_EOD_NOT_UPDATED",
+    "DATA_LIMIT_QQQ_CLOSE_SOURCE_DISAGREEMENT",
+    "DATA_LIMIT_WEEKLY_NOT_VERIFIED"
   ],
   "last_end_of_day_review_session": "2026-12-23",
   "rearm_status": "not_implemented_no_continuous_detector",
@@ -12162,14 +12162,111 @@
       ],
       "earnings": "No major index-heavy earnings identified in checked lists, complete 5-session coverage unverified",
       "refresh_condition": "new official release or expiry"
+    },
+    "US_DEC24_1330_PENDING": {
+      "session": "2026-12-24",
+      "checked_at_utc": "2026-12-24T18:25:35Z",
+      "nominal_slot_et": "2026-12-24T13:30:00-05:00",
+      "actual_close_et": "2026-12-24T13:00:00-05:00",
+      "next_check_et": "2026-12-24T14:30:00-05:00",
+      "weekly_calendar_completed": true,
+      "daily_close_verified": false,
+      "weekly_indicators_verified": false,
+      "final_attempt_completed": false,
+      "reason": "Collector unchanged; QQQ current-session daily row 680.95 ChartExchange with post-close timestamp 13:02:38, versus StockAnalysis close header 680.73 and its history page still market-open 12:55. QQQM and VOO current-session provider closing rows available, but defer integrated close/weekly report until next supported slot for reconciliation; no provisional values promoted to final state.",
+      "partial_provider_rows": {
+        "QQQ": {
+          "chart_exchange_daily_close": 680.95,
+          "stockanalysis_close_header": 680.73,
+          "verified_consensus": false,
+          "source_urls": [
+            "https://chartexchange.com/symbol/nasdaq-qqq/historical/",
+            "https://stockanalysis.com/etf/qqq/",
+            "https://stockanalysis.com/etf/qqq/history/"
+          ]
+        },
+        "QQQM": {
+          "close": 280.35,
+          "prior": 278.89,
+          "date": "2026-12-24",
+          "at_et": "13:00",
+          "source_url": "https://stockanalysis.com/etf/qqqm/history/"
+        },
+        "VOO": {
+          "close": 680.55,
+          "prior": 675.39,
+          "date": "2026-12-24",
+          "at_et": "13:00",
+          "source_url": "https://stockanalysis.com/etf/voo/history/"
+        }
+      },
+      "delivery_status": "unverified",
+      "refresh_condition": "next supported closing slot"
+    },
+    "US_DEC24_1330_RISK": {
+      "checked_at_utc": "2026-12-24T18:25:35Z",
+      "VIX": {
+        "value": 14.85,
+        "observed_at": "2026-12-24T12:58:31-05:00",
+        "source": "https://www.investing.com/indices/volatility-s-p-500-historical-data"
+      },
+      "SOX": {
+        "pct": -0.22,
+        "observed_at": "2026-12-24T12:33:33-05:00",
+        "source": "https://www.investing.com/indices/phlx-semiconductor"
+      },
+      "RSP": {
+        "pct": 0.84,
+        "observed_at": "2026-12-24T13:00:00-05:00",
+        "source": "https://stockanalysis.com/etf/rsp/history/",
+        "proxy": true
+      },
+      "nominal10y": {
+        "value": 5.031,
+        "observed_at": "2026-12-24T13:01:49-05:00",
+        "source": "https://www.investing.com/rates-bonds/u.s.-10-year-bond-yield"
+      },
+      "official_nominal10y": {
+        "value": 5.02,
+        "date": "2026-12-22",
+        "source": "https://fred.stlouisfed.org/series/DGS10"
+      },
+      "real10y": {
+        "value": 2.86,
+        "date": "2026-12-22",
+        "source": "https://fred.stlouisfed.org/series/DFII10"
+      },
+      "VXN": {
+        "value": 21.07,
+        "date": "2026-12-23",
+        "source": "https://fred.stlouisfed.org/series/VXNCLS"
+      },
+      "same_elapsed_volume": "unverified",
+      "refresh_condition": "next supported slot or new daily release"
+    },
+    "CNN_DEC24_1330_SECONDARY": {
+      "value": 54,
+      "stage": "neutral secondary",
+      "component_latest": "2026-12-24T12:08:00-05:00",
+      "checked_at_utc": "2026-12-24T18:25:35Z",
+      "source": "https://fgscore.com/en/markets/sp500",
+      "official_verified": false,
+      "headline_timestamp_verified": false,
+      "prior_trading_day_and_five_session_comparison": "unverified",
+      "change": "same as last sample; no new publication established",
+      "refresh_condition": "new verified published score only"
     }
   },
   "privacy": "Only public market facts, source timestamps and generic monitoring judgments; never portfolio holdings, balances, credentials, or personal information",
   "last_evaluation_utc": "2026-12-24T17:30:00Z",
-  "last_check_prepared_utc": "2026-12-24T17:30:00Z",
-  "last_check_kind": "external_intraday_no_material_change",
-  "last_check_condition_ids": [],
-  "last_notification_decision": "no_material_change_minimal_status",
+  "last_check_prepared_utc": "2026-12-24T18:25:35Z",
+  "last_check_kind": "early_close_pending_reconciliation_data_limit",
+  "last_check_condition_ids": [
+    "DATA_LIMIT_EOD_NOT_UPDATED",
+    "DATA_LIMIT_QQQ_CLOSE_SOURCE_DISAGREEMENT",
+    "DATA_LIMIT_WEEKLY_NOT_VERIFIED"
+  ],
+  "last_notification_decision": "data_limit_pending",
   "last_price_source": "StockAnalysis external regular-session quote samples",
   "last_external_end_of_day": {
     "session": "2026-12-23",
@@ -12244,7 +12341,7 @@
     "limitations": "External same-session provider closes positive; no new daily downside tier. QQQ closes above old Dec21 SMA50, current SMA50 not verified. QQQM plan-based conditional review / stabilization hold; VOO observe. Collector unchanged at 15:06 ET, stale prior-session reference Dec21 instead of Dec22; no valid collector EOD. No orders."
   },
   "last_data_quality_observation": {
-    "checked_at_utc": "2026-12-24T17:30:00Z",
+    "checked_at_utc": "2026-12-24T18:25:35Z",
     "collector_generated_utc": "2026-12-23T20:06:42.969935+00:00",
     "collector_mode": "regular_session",
     "collector_sha": "dd642cc2e515487e176683fb5ccdfae3d18b2d82",
@@ -12253,22 +12350,24 @@
     "reference_session": "2026-12-21",
     "expected_reference_session": "2026-12-23",
     "reference_fixed_before_open": false,
-    "latest_known_workflow_id": 51485319927,
+    "latest_workflow_id": 51485319927,
+    "latest_workflow_started_utc": "2026-12-24T01:45:48Z",
+    "job_conclusion": "success",
     "save": "skipped",
     "upload": "skipped",
     "deploy": "skipped",
-    "latest_run_list": "unavailable; known run jobs rechecked",
+    "latest_run_list": "verified last 5 runs; none started Dec24 regular session",
     "source": "https://github.com/ljh091717-cloud/market-etf-monitor/actions/runs/51485319927"
   },
-  "last_check_report_decision": "no_material_change",
+  "last_check_report_decision": "defer_integrated_eod_to_1430",
   "last_assessment_nominal_et": "2026-12-24T12:30:00-05:00",
   "last_assessment_prepared_utc": "2026-12-24T17:30:00Z",
   "last_assessment_kind": "external_intraday_no_material_change",
   "last_assessment_condition_ids": [],
-  "last_check_report_decision_reason": "VOO minor band-edge sample not confirmed, QQQM same band, no new downside threshold, stale collector already reported",
-  "last_check_attempt_utc": "2026-12-24T17:28:34Z",
-  "last_check_nominal_et": "2026-12-24T12:30:00-05:00",
-  "last_check_data_status": "collector stale; external current-date quotes",
+  "last_check_report_decision_reason": "Collector unchanged; QQQ current-session daily row 680.95 ChartExchange with post-close timestamp 13:02:38, versus StockAnalysis close header 680.73 and its history page still market-open 12:55. QQQM and VOO current-session provider closing rows available, but defer integrated close/weekly report until next supported slot for reconciliation; no provisional values promoted to final state.",
+  "last_check_attempt_utc": "2026-12-24T18:25:35Z",
+  "last_check_nominal_et": "2026-12-24T13:30:00-05:00",
+  "last_check_data_status": "partial provider daily close rows; QQQ disagreement; no current collector or weekly verification",
   "last_evaluation_prepared_utc": "2026-12-23T22:27:46Z",
   "last_evaluation_kind": "2026-12-23_1730_EXTERNAL_EOD_REFERENCE_LIMIT",
   "last_evaluation_condition_ids": [
@@ -12276,10 +12375,10 @@
     "DATA_LIMIT_REFERENCE_WRONG_SESSION",
     "QQQ_CLOSE_ABOVE_OLD_SMA50_REFERENCE_ONLY"
   ],
-  "last_check_completed_utc": "2026-12-24T17:30:00Z",
+  "last_check_completed_utc": "2026-12-24T18:25:35Z",
   "last_assessment_snapshot_generated_utc": "2026-12-23T20:06:42.969935+00:00",
   "last_stale_snapshot_observed": {
-    "checked_at_utc": "2026-12-24T17:30:00Z",
+    "checked_at_utc": "2026-12-24T18:25:35Z",
     "collector_generated_utc": "2026-12-23T20:06:42.969935+00:00",
     "collector_mode": "regular_session",
     "collector_sha": "dd642cc2e515487e176683fb5ccdfae3d18b2d82",
@@ -12288,11 +12387,13 @@
     "reference_session": "2026-12-21",
     "expected_reference_session": "2026-12-23",
     "reference_fixed_before_open": false,
-    "latest_known_workflow_id": 51485319927,
+    "latest_workflow_id": 51485319927,
+    "latest_workflow_started_utc": "2026-12-24T01:45:48Z",
+    "job_conclusion": "success",
     "save": "skipped",
     "upload": "skipped",
     "deploy": "skipped",
-    "latest_run_list": "unavailable; known run jobs rechecked",
+    "latest_run_list": "verified last 5 runs; none started Dec24 regular session",
     "source": "https://github.com/ljh091717-cloud/market-etf-monitor/actions/runs/51485319927"
   },
   "last_end_of_day_data_quality": {
@@ -12320,17 +12421,17 @@
     "refresh": "next supported check"
   },
   "last_data_update_verified_at_this_check": false,
-  "last_check_report_prepared_utc": "2026-12-24T15:32:17Z",
-  "last_check_report_kind": "2026-12-24_1030_EXTERNAL_INTRADAY_BAND_RECOVERY_DATA_LIMIT",
+  "last_check_report_prepared_utc": "2026-12-24T18:25:35Z",
+  "last_check_report_kind": "early_close_pending_reconciliation_data_limit",
   "last_check_report_condition_ids": [
-    "QQQM_SAMPLE_REENTERS_THIRD_BAND",
-    "DATA_LIMIT_COLLECTOR_STALE",
-    "DATA_LIMIT_REFERENCE_WRONG_SESSION"
+    "DATA_LIMIT_EOD_NOT_UPDATED",
+    "DATA_LIMIT_QQQ_CLOSE_SOURCE_DISAGREEMENT",
+    "DATA_LIMIT_WEEKLY_NOT_VERIFIED"
   ],
-  "last_check_summary": "No material change. QQQM still third band; VOO sampled $680.48 above second band by 0.071% (not confirmed recovery/rearm); raw daily changes positive. Plan-based conditional review QQQM; stabilization hold pending close/weekly and confirmed budget/risk limits. VOO observe. No orders.",
-  "last_checked_at_utc": "2026-12-24T17:30:00Z",
-  "last_check_slot_et": "2026-12-24T12:30:00-05:00",
-  "notification_decision": "no_material_change_minimal_status",
+  "last_check_summary": "Collector unchanged; QQQ current-session daily row 680.95 ChartExchange with post-close timestamp 13:02:38, versus StockAnalysis close header 680.73 and its history page still market-open 12:55. QQQM and VOO current-session provider closing rows available, but defer integrated close/weekly report until next supported slot for reconciliation; no provisional values promoted to final state.",
+  "last_checked_at_utc": "2026-12-24T18:25:35Z",
+  "last_check_slot_et": "2026-12-24T13:30:00-05:00",
+  "notification_decision": "data_limit_pending",
   "last_daily_reference_session_date": "2026-12-21",
   "last_inspection_utc": "2026-12-23T22:27:46Z",
   "last_inspection_kind": "2026-12-23_1730_EXTERNAL_EOD_REFERENCE_LIMIT",
@@ -12419,7 +12520,7 @@
       }
     }
   },
-  "next_check_condition": "QQQM $280 hold / $274.42 and $273.14 downside; VOO $680 sample vs daily close, $670/$655 downside; QQQ old SMA200 $685.56, $666.39/$663.36 downside. Dec24 13:00 ET early close; verify all same-session provider daily closes and completed weekly indicators at 13:30 ET or 14:30 ET if needed, once only.",
+  "next_check_condition": "Dec24 14:30 ET integrated close review if verified; QQQM $280, VOO $680, QQQ weekly EMA20/50; no orders.",
   "delivery_status": "unverified",
   "last_assessment_report_decision": "no_material_change",
   "last_external_review_session": "2026-12-24",
@@ -12431,21 +12532,43 @@
     "VOO:below:first"
   ],
   "pending_early_close_review": {
-    "session": "2026-11-27",
-    "checked_at_utc": "2026-11-27T19:25:38Z",
-    "actual_close_et": "2026-11-27T13:00:00-05:00",
-    "next_check_et": null,
+    "session": "2026-12-24",
+    "checked_at_utc": "2026-12-24T18:25:35Z",
+    "nominal_slot_et": "2026-12-24T13:30:00-05:00",
+    "actual_close_et": "2026-12-24T13:00:00-05:00",
+    "next_check_et": "2026-12-24T14:30:00-05:00",
+    "weekly_calendar_completed": true,
     "daily_close_verified": false,
     "weekly_indicators_verified": false,
-    "reason": "All three StockAnalysis overview pages show Nov27 13:00 ET close quotes; QQQM Yahoo daily row confirms 268.05, VOO Motley Fool 13:00 quote confirms 669.79 but daily row not verified, QQQ historical row 650.72 conflicts with 650.99 close quote and shows generic 16:00 time. GitHub still Nov25 EOD, no verified current weekly indicators. Calendar week completed; price recovery supported, full daily set and technical indicators not verified. Do not overwrite last valid collector snapshot or mark full EOD review completed. No repeated analysis later today.",
-    "source_urls": [
-      "https://www.nyse.com/trade/hours-calendars",
-      "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule",
-      "https://stockanalysis.com/etf/qqq/history/",
-      "https://stockanalysis.com/etf/qqqm/history/",
-      "https://stockanalysis.com/etf/voo/history/"
-    ],
-    "final_attempt_completed": true
+    "final_attempt_completed": false,
+    "reason": "Collector unchanged; QQQ current-session daily row 680.95 ChartExchange with post-close timestamp 13:02:38, versus StockAnalysis close header 680.73 and its history page still market-open 12:55. QQQM and VOO current-session provider closing rows available, but defer integrated close/weekly report until next supported slot for reconciliation; no provisional values promoted to final state.",
+    "partial_provider_rows": {
+      "QQQ": {
+        "chart_exchange_daily_close": 680.95,
+        "stockanalysis_close_header": 680.73,
+        "verified_consensus": false,
+        "source_urls": [
+          "https://chartexchange.com/symbol/nasdaq-qqq/historical/",
+          "https://stockanalysis.com/etf/qqq/",
+          "https://stockanalysis.com/etf/qqq/history/"
+        ]
+      },
+      "QQQM": {
+        "close": 280.35,
+        "prior": 278.89,
+        "date": "2026-12-24",
+        "at_et": "13:00",
+        "source_url": "https://stockanalysis.com/etf/qqqm/history/"
+      },
+      "VOO": {
+        "close": 680.55,
+        "prior": 675.39,
+        "date": "2026-12-24",
+        "at_et": "13:00",
+        "source_url": "https://stockanalysis.com/etf/voo/history/"
+      }
+    },
+    "delivery_status": "unverified"
   },
   "early_close_final_attempt": {
     "session": "2026-11-27",
