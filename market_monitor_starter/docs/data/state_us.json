@@ -1,19 +1,18 @@
 {
-  "last_check_utc": "2026-12-23T20:06:42.969935+00:00",
-  "reference_date": "2026-12-23",
+  "last_check_utc": "2026-12-24T19:38:21.593567+00:00",
+  "reference_date": "2026-12-24",
   "config_revision": "2026-10-19.1",
   "last_prices": {
-    "QQQ": 675.23,
-    "QQQM": 278.045,
-    "VOO": 673.85
+    "QQQ": 680.8400268554688,
+    "QQQM": 280.3800048828125,
+    "VOO": 680.6799926757812
   },
   "active_conditions": [
     "QQQ:high252:-10",
     "QQQM:below:first",
     "QQQM:below:second",
-    "QQQM:below:third",
-    "VOO:below:first",
-    "VOO:band:second"
+    "QQQM:band:third",
+    "VOO:below:first"
   ],
   "last_notification": null,
   "delivery_status": "not observable by collector",
