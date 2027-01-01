@@ -14225,6 +14225,36 @@
       "earnings_source": "https://finance.yahoo.com/calendar/earnings?from=2027-01-04&to=2027-01-08",
       "earnings_note": "partial calendar, official IR not comprehensively verified",
       "refresh_condition": "next official release or schedule change"
+    },
+    "US_EXCHANGE_CALENDAR_2027": {
+      "source_urls": [
+        "https://www.nyse.com/trade/hours-calendars",
+        "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule"
+      ],
+      "observed_date": "2027-01-01",
+      "checked_at_utc": "2027-01-01T15:33:30Z",
+      "market_status": "New Year's Day; NYSE and Nasdaq closed",
+      "next_regular_session": "2027-01-04",
+      "full_holidays": [
+        "2027-01-01",
+        "2027-01-18",
+        "2027-02-15",
+        "2027-03-26",
+        "2027-05-31",
+        "2027-06-18",
+        "2027-07-05",
+        "2027-09-06",
+        "2027-11-25",
+        "2027-12-24"
+      ],
+      "early_closes": [
+        {
+          "date": "2027-11-26",
+          "close_et": "13:00"
+        }
+      ],
+      "refresh_condition": "Official calendar revision or unscheduled closure; verify next actual trading date",
+      "holiday_run": "No market analysis or new signals; prior valid market and report state retained"
     }
   },
   "privacy": "Only public market facts, source timestamps and generic monitoring judgments; never portfolio holdings, balances, credentials, or personal information",
