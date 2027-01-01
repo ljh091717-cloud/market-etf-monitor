@@ -14232,10 +14232,8 @@
         "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule"
       ],
       "observed_date": "2027-01-01",
-      "checked_at_utc": "2027-01-01T15:33:30Z",
-      "market_status": "New Year's Day; NYSE and Nasdaq closed",
-      "next_regular_session": "2027-01-04",
-      "full_holidays": [
+      "checked_at_utc": "2027-01-01T22:28:17Z",
+      "full_closures": [
         "2027-01-01",
         "2027-01-18",
         "2027-02-15",
@@ -14247,14 +14245,10 @@
         "2027-11-25",
         "2027-12-24"
       ],
-      "early_closes": [
-        {
-          "date": "2027-11-26",
-          "close_et": "13:00"
-        }
-      ],
-      "refresh_condition": "Official calendar revision or unscheduled closure; verify next actual trading date",
-      "holiday_run": "No market analysis or new signals; prior valid market and report state retained"
+      "early_closures": {
+        "2027-11-26": "13:00 America/New_York"
+      },
+      "refresh_condition": "Official calendar revision or unscheduled market closure; confirm trading status each run"
     },
     "US_HOLIDAY_CHECK_2027": {
       "observed_date": "2027-01-01",
@@ -14273,6 +14267,16 @@
       "save_upload_deploy": "skipped",
       "market_report": "not prepared; holiday; previous end-of-day review retained",
       "delivery_status": "unverified"
+    },
+    "US_HOLIDAY_GATE": {
+      "observed_date": "2027-01-01",
+      "checked_at_utc": "2027-01-01T22:28:17Z",
+      "status": "closed_new_years_day_no_new_market_signal",
+      "prior_eod_review_session": "2026-12-31",
+      "latest_collector_generated_utc": "2026-12-31T20:59:52.235605+00:00",
+      "latest_collector_mode": "regular_session",
+      "latest_collector_sha": "0398e63636bfb24d843d391d7383ce25e49007fe",
+      "refresh_condition": "Next regular trading session or new verified end-of-day snapshot"
     }
   },
   "privacy": "Only public market facts, source timestamps and generic monitoring judgments; never portfolio holdings, balances, credentials, or personal information",
