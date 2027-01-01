@@ -14255,6 +14255,24 @@
       ],
       "refresh_condition": "Official calendar revision or unscheduled closure; verify next actual trading date",
       "holiday_run": "No market analysis or new signals; prior valid market and report state retained"
+    },
+    "US_HOLIDAY_CHECK_2027": {
+      "observed_date": "2027-01-01",
+      "checked_at_utc": "2027-01-01T16:28:09Z",
+      "market_closed": true,
+      "source_urls": [
+        "https://www.nyse.com/trade/hours-calendars",
+        "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule"
+      ],
+      "next_regular_session": "2027-01-04",
+      "refresh_condition": "next scheduled trading day or exchange notice",
+      "collector_generated_utc": "2026-12-31T20:59:52.235605+00:00",
+      "collector_mode": "regular_session",
+      "latest_run_id": 53073131236,
+      "latest_run_job_success": true,
+      "save_upload_deploy": "skipped",
+      "market_report": "not prepared; holiday; previous end-of-day review retained",
+      "delivery_status": "unverified"
     }
   },
   "privacy": "Only public market facts, source timestamps and generic monitoring judgments; never portfolio holdings, balances, credentials, or personal information",
